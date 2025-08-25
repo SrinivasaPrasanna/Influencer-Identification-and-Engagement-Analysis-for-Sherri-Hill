@@ -1,0 +1,1394 @@
+2025-08-24 16:43:07,769 - INFO - ====== WebDriver manager ======
+2025-08-24 16:43:10,262 - INFO - Get LATEST geckodriver version for 142.0 firefox
+2025-08-24 16:43:10,705 - INFO - Get LATEST geckodriver version for 142.0 firefox
+2025-08-24 16:43:10,844 - INFO - There is no [win64] geckodriver "v0.36.0" for browser firefox "142.0" in cache
+2025-08-24 16:43:10,845 - INFO - Get LATEST geckodriver version for 142.0 firefox
+2025-08-24 16:43:10,976 - INFO - Getting latest mozilla release info for v0.36.0
+2025-08-24 16:43:11,329 - INFO - About to download new driver from https://github.com/mozilla/geckodriver/releases/download/v0.36.0/geckodriver-v0.36.0-win64.zip
+2025-08-24 16:43:11,815 - INFO - Driver downloading response is 200
+2025-08-24 16:43:11,936 - INFO - Get LATEST geckodriver version for 142.0 firefox
+2025-08-24 16:43:12,138 - INFO - Driver has been saved in cache [C:\Users\YourStory\.wdm\drivers\geckodriver\win64\v0.36.0]
+2025-08-24 16:44:23,106 - INFO - ====== WebDriver manager ======
+2025-08-24 16:44:24,803 - INFO - Get LATEST geckodriver version for 142.0 firefox
+2025-08-24 16:44:25,192 - INFO - Get LATEST geckodriver version for 142.0 firefox
+2025-08-24 16:44:25,326 - INFO - Driver [C:\Users\YourStory\.wdm\drivers\geckodriver\win64\v0.36.0\geckodriver.exe] found in cache
+2025-08-24 16:45:49,291 - INFO - ====== WebDriver manager ======
+2025-08-24 16:45:50,971 - INFO - Get LATEST geckodriver version for 142.0 firefox
+2025-08-24 16:45:51,364 - INFO - Get LATEST geckodriver version for 142.0 firefox
+2025-08-24 16:45:51,496 - INFO - Driver [C:\Users\YourStory\.wdm\drivers\geckodriver\win64\v0.36.0\geckodriver.exe] found in cache
+2025-08-24 17:00:42,135 - INFO - ====== WebDriver manager ======
+2025-08-24 17:00:43,850 - INFO - Get LATEST geckodriver version for 142.0 firefox
+2025-08-24 17:00:44,261 - INFO - Get LATEST geckodriver version for 142.0 firefox
+2025-08-24 17:00:44,397 - INFO - Driver [C:\Users\YourStory\.wdm\drivers\geckodriver\win64\v0.36.0\geckodriver.exe] found in cache
+2025-08-24 17:02:25,552 - INFO - ====== WebDriver manager ======
+2025-08-24 17:02:27,235 - INFO - Get LATEST geckodriver version for 142.0 firefox
+2025-08-24 17:02:27,637 - INFO - Get LATEST geckodriver version for 142.0 firefox
+2025-08-24 17:02:27,782 - INFO - Driver [C:\Users\YourStory\.wdm\drivers\geckodriver\win64\v0.36.0\geckodriver.exe] found in cache
+2025-08-24 17:04:59,384 - INFO - ====== WebDriver manager ======
+2025-08-24 17:05:01,065 - INFO - Get LATEST geckodriver version for 142.0 firefox
+2025-08-24 17:05:01,471 - INFO - Get LATEST geckodriver version for 142.0 firefox
+2025-08-24 17:05:01,608 - INFO - Driver [C:\Users\YourStory\.wdm\drivers\geckodriver\win64\v0.36.0\geckodriver.exe] found in cache
+2025-08-24 17:06:57,273 - INFO - ====== WebDriver manager ======
+2025-08-24 17:06:58,924 - INFO - Get LATEST geckodriver version for 142.0 firefox
+2025-08-24 17:06:59,320 - INFO - Get LATEST geckodriver version for 142.0 firefox
+2025-08-24 17:06:59,449 - INFO - Driver [C:\Users\YourStory\.wdm\drivers\geckodriver\win64\v0.36.0\geckodriver.exe] found in cache
+2025-08-24 17:13:52,994 - INFO - ====== WebDriver manager ======
+2025-08-24 17:13:54,703 - INFO - Get LATEST geckodriver version for 142.0 firefox
+2025-08-24 17:13:55,100 - INFO - Get LATEST geckodriver version for 142.0 firefox
+2025-08-24 17:13:55,232 - INFO - Driver [C:\Users\YourStory\.wdm\drivers\geckodriver\win64\v0.36.0\geckodriver.exe] found in cache
+2025-08-24 17:16:31,840 - INFO - ====== WebDriver manager ======
+2025-08-24 17:16:33,538 - INFO - Get LATEST geckodriver version for 142.0 firefox
+2025-08-24 17:16:33,829 - INFO - Get LATEST geckodriver version for 142.0 firefox
+2025-08-24 17:16:33,951 - INFO - Driver [C:\Users\YourStory\.wdm\drivers\geckodriver\win64\v0.36.0\geckodriver.exe] found in cache
+2025-08-24 17:20:00,006 - INFO - Opening source: https://www.instagram.com/sherrihill/
+2025-08-24 17:21:46,451 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DLlIF7dpKAF/
+2025-08-24 17:22:08,954 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DC2gQCPJz-3/
+2025-08-24 17:22:30,897 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/C9clsvHJpCS/
+2025-08-24 17:22:52,697 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DJr2oxmpYrT/
+2025-08-24 17:23:15,421 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DBTz2KMJEjo/
+2025-08-24 17:23:38,056 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C-sec9LpVHp/
+2025-08-24 17:23:59,963 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C7uhee3p9cz/
+2025-08-24 17:24:22,022 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DGvmqjWJw30/
+2025-08-24 17:24:44,539 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DEGSHrcJ3jQ/
+2025-08-24 17:25:06,661 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DEh-X4ypyfK/
+2025-08-24 17:25:29,158 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C_JdfDmJ1mu/
+2025-08-24 17:25:50,979 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DKdEEPJpEp9/
+2025-08-24 17:26:13,892 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DEdSWczJsOe/
+2025-08-24 17:26:36,782 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DIUgaO8pA4k/
+2025-08-24 17:26:58,824 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DBkK9KlpVhL/
+2025-08-24 17:27:21,973 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DAtuvXqpYXr/
+2025-08-24 17:27:44,089 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/C878HDFp1Ji/
+2025-08-24 17:28:05,742 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DHXMf5Gpf-l/
+2025-08-24 17:28:27,834 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C9Q60ufJomp/
+2025-08-24 17:28:49,690 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DGMAx6Ppp5g/
+2025-08-24 17:29:11,561 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DMfnflnunal/
+2025-08-24 17:29:34,046 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DFdJba0pGAf/
+2025-08-24 17:29:56,516 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DCNDDpVpGOG/
+2025-08-24 17:30:20,508 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DMxpYEvOaa3/
+2025-08-24 17:30:42,826 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C9i4GX-JeXc/
+2025-08-24 17:31:05,131 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DG01ntXJVy9/
+2025-08-24 17:31:27,580 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DIITdO5umXz/
+2025-08-24 17:31:50,006 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/C-nTyOVpX9x/
+2025-08-24 17:32:12,348 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/C8nNz93pCGR/
+2025-08-24 17:32:34,451 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DA06WJYJMX0/
+2025-08-24 17:32:56,633 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DMLelpEJ9H8/
+2025-08-24 17:33:18,787 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DGBWWe1JNQR/
+2025-08-24 17:33:40,864 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DBRWNVCp2RQ/
+2025-08-24 17:34:03,109 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C7pB1vopZlD/
+2025-08-24 17:34:25,343 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DABaO4tJ6ky/
+2025-08-24 17:34:47,239 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DIt04AoJYgA/
+2025-08-24 17:35:09,732 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DLgghbiOh5g/
+2025-08-24 17:35:31,655 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DKISTFpJX8_/
+2025-08-24 17:35:54,055 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DMqcxhdp0Rs/
+2025-08-24 17:36:16,192 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DHcPS3mp8Mx/
+2025-08-24 17:36:38,076 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/C7zSgQNpzng/
+2025-08-24 17:37:00,109 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DAeYqPdp6U8/
+2025-08-24 17:37:21,813 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DKp12qyJ4O9/
+2025-08-24 17:37:44,091 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DEQLWL6JZG9/
+2025-08-24 17:38:05,894 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DMBDidIpZT3/
+2025-08-24 17:38:28,212 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DATgiorJDr0/
+2025-08-24 17:38:50,420 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DLqUXqjJ6el/
+2025-08-24 17:39:13,906 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DNMAi8Qp0ad/
+2025-08-24 17:39:35,969 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DHJbk9mpuN7/
+2025-08-24 17:39:58,178 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DDsAsoZpGPD/
+2025-08-24 17:40:19,923 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DI14flzpoa2/
+2025-08-24 17:40:42,732 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DE77XPOpaa5/
+2025-08-24 17:41:04,978 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DIK5f78ODnw/
+2025-08-24 17:41:27,313 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DF1acz6Jo58/
+2025-08-24 17:41:49,025 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DI4TDSKpdiV/
+2025-08-24 17:42:11,024 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DJHkIq9JBia/
+2025-08-24 17:42:33,087 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C-yJQBMJVmP/
+2025-08-24 17:42:55,375 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DEYOewPpsXk/
+2025-08-24 17:43:17,456 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DCW81S5JgBL/
+2025-08-24 17:43:39,831 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DJj5Q3rpQMg/
+2025-08-24 17:44:02,076 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DGgtHWYJs7b/
+2025-08-24 17:44:23,990 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DJXLjuMpe-q/
+2025-08-24 17:44:45,795 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DIZ8ZAapIIt/
+2025-08-24 17:45:08,240 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C_oGRGQppE3/
+2025-08-24 17:45:31,277 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DGG896TpORe/
+2025-08-24 17:45:53,558 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C98ulchpiic/
+2025-08-24 17:46:15,860 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DD4oIm7JsB9/
+2025-08-24 17:46:38,991 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DKYNpfcpZNC/
+2025-08-24 17:47:00,940 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DA6T5uxpKb1/
+2025-08-24 17:47:23,063 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DNY4B4FpXXS/
+2025-08-24 17:47:45,497 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DLYVBq7JQhD/
+2025-08-24 17:48:07,656 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DJcb5I0pTC4/
+2025-08-24 17:48:29,599 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DKscFXjp4Vw/
+2025-08-24 17:48:51,949 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DLxurl-JUx_/
+2025-08-24 17:49:13,926 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C_Ex73sp3HD/
+2025-08-24 17:49:35,889 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C-d7Q9UxGdU/
+2025-08-24 17:49:58,574 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C-N3Qmkpkag/
+2025-08-24 17:50:20,996 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DGqM3ZIJVJE/
+2025-08-24 17:50:43,447 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DLdt7M7pRoA/
+2025-08-24 17:51:06,710 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DD-JPTlJWkT/
+2025-08-24 17:51:28,823 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DARVUAOpkQy/
+2025-08-24 17:51:52,481 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DDNBVWuJPBL/
+2025-08-24 17:52:14,737 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/C7Zwkz0pilY/
+2025-08-24 17:52:36,751 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DFB_TIFp1Ax/
+2025-08-24 17:52:58,667 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DBrN5hVpnBI/
+2025-08-24 17:53:20,779 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DAO-ztCp51O/
+2025-08-24 17:53:42,980 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DKF1T-_pGBq/
+2025-08-24 17:54:04,912 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C-_FINGJ7tm/
+2025-08-24 17:54:26,680 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DE28VovJTi0/
+2025-08-24 17:54:49,018 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DA9Bb2FJ9YC/
+2025-08-24 17:55:11,102 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C7hLZbju_ma/
+2025-08-24 17:55:35,487 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DHzl9trp127/
+2025-08-24 17:55:59,321 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DGZm43HOcKs/
+2025-08-24 17:56:21,391 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DCp87QpJkAh/
+2025-08-24 17:56:45,034 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DHGwD0PpVmI/
+2025-08-24 17:57:09,292 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C8kn_yfqvtS/
+2025-08-24 17:57:32,249 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DJSDYJgpF_E/
+2025-08-24 17:57:54,555 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DJe4g5zpQsN/
+2025-08-24 17:58:18,236 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DK-G1nlJo-E/
+2025-08-24 17:58:40,038 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DKP4RoxJ3vp/
+2025-08-24 17:59:02,050 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DE-hFJzpiyK/
+2025-08-24 17:59:24,286 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DAHvTtHpaFE/
+2025-08-24 17:59:47,490 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/C-vOl_xJDrH/
+2025-08-24 18:00:09,518 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DK0MI8rJkKI/
+2025-08-24 18:00:32,245 - WARNING - Skipping broken/private: https://www.instagram.com/settyapp/reel/DIwZ_UnOpCv/
+2025-08-24 18:00:54,258 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DNuHMCbWPIm/
+2025-08-24 18:01:16,154 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DIzB5TSJNox/
+2025-08-24 18:01:38,081 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DIrvagEpRID/
+2025-08-24 18:01:59,992 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C93k9JGJf4U/
+2025-08-24 18:02:22,577 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DI-AfZvJcid/
+2025-08-24 18:02:44,667 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C85QugcJrWb/
+2025-08-24 18:03:08,049 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/C8iHsD8JUTB/
+2025-08-24 18:03:30,538 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DFN4OQDJTdN/
+2025-08-24 18:03:52,693 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DC4tntvpy96/
+2025-08-24 18:04:15,009 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DAoRbzDpKeH/
+2025-08-24 18:04:36,994 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/C7eujsds90c/
+2025-08-24 18:04:58,841 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DCrnhlEJRFW/
+2025-08-24 18:05:23,831 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/C8Udbk6pm5U/
+2025-08-24 18:05:46,281 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DNQi9I-OxFy/
+2025-08-24 18:06:09,168 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DIhabHWJ660/
+2025-08-24 18:06:31,659 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DFvZLmzJQA5/
+2025-08-24 18:06:53,545 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DLvowR5p2Xq/
+2025-08-24 18:07:16,055 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DDADPBrpSlH/
+2025-08-24 18:07:38,861 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DEkn2oBpX-P/
+2025-08-24 18:08:00,839 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C75FX5CJqMl/
+2025-08-24 18:08:23,506 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DFLU2-wJ9yM/
+2025-08-24 18:08:46,285 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/C8ZzSbdJFL-/
+2025-08-24 18:09:08,356 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DFOp3lUpjpy/
+2025-08-24 18:09:30,581 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DDSlk-2pYV0/
+2025-08-24 18:09:52,911 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DCR3kdZpyUb/
+2025-08-24 18:10:14,914 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C8gLMGOOwhy/
+2025-08-24 18:10:37,434 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DJ0JRw0pp-D/
+2025-08-24 18:10:59,735 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DLNsnH5J_uI/
+2025-08-24 18:11:22,155 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DFf12x8JZWD/
+2025-08-24 18:11:44,621 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C-ktrfwpjMl/
+2025-08-24 18:12:06,438 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C_rGM84puZO/
+2025-08-24 18:12:28,624 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DBeEeyDpfkA/
+2025-08-24 18:12:50,690 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DKnd8uAp3wN/
+2025-08-24 18:13:13,245 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DCEy3dMJ2b4/
+2025-08-24 18:13:35,285 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C-G-TJJpie9/
+2025-08-24 18:13:58,200 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C_1ESjEpf4f/
+2025-08-24 18:14:20,341 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DCkcfklJy8v/
+2025-08-24 18:14:42,801 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DHtRkiqpkrp/
+2025-08-24 18:15:04,836 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DGlQz4qJWtR/
+2025-08-24 18:15:27,335 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C_9TDlwJlFa/
+2025-08-24 18:15:49,448 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DHeh8v-pYQm/
+2025-08-24 18:16:11,715 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C_tpXo7Jixe/
+2025-08-24 18:16:34,402 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DB6xnEbJ6K-/
+2025-08-24 18:16:56,153 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DNrFXgIUhWc/
+2025-08-24 18:17:18,295 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DLihU-KJzf7/
+2025-08-24 18:17:41,625 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DCxYYn7pFLc/
+2025-08-24 18:18:03,353 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DDX2ZO5pQRL/
+2025-08-24 18:18:25,424 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DBEM_1npTrT/
+2025-08-24 18:18:49,224 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DKaNfvSJys8/
+2025-08-24 18:19:13,205 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DE1ABbApODb/
+2025-08-24 18:19:35,815 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C7mWr5WOv6z/
+2025-08-24 18:19:58,078 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DCz8Y8SJaXR/
+2025-08-24 18:20:20,281 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/C_tCFQep9n4/
+2025-08-24 18:20:42,488 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DISe3W9JRqY/
+2025-08-24 18:21:06,536 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DGWwemGJ7l6/
+2025-08-24 18:21:28,729 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DDFS2r-JGlr/
+2025-08-24 18:21:53,978 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DG-xzrhxYUC/
+2025-08-24 18:22:16,118 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C-QuLv_JC46/
+2025-08-24 18:22:37,965 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DEf7Cq_JgPh/
+2025-08-24 18:23:01,234 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C9L4hK-pgMs/
+2025-08-24 18:23:23,397 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DA_kcHZp_rP/
+2025-08-24 18:23:46,544 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DGOIds7Jn2k/
+2025-08-24 18:24:08,600 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/C8ChIKaJzS1/
+2025-08-24 18:24:30,303 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DIfFCzmJUBs/
+2025-08-24 18:24:52,279 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/C_i7-E1JPEH/
+2025-08-24 18:25:14,045 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DKVLTWspKpz/
+2025-08-24 18:25:36,225 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/C-bmra9xe6I/
+2025-08-24 18:25:58,695 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DBbgtTCJ_Fi/
+2025-08-24 18:26:20,851 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DFtM8EcpU5U/
+2025-08-24 18:26:42,978 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C8zxnJKpSY_/
+2025-08-24 18:27:04,794 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DMtK90Qp7vQ/
+2025-08-24 18:27:27,546 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DMQ4MosJ-OK/
+2025-08-24 18:28:12,085 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DFiPVLAJMxj/
+2025-08-24 18:28:12,092 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DAbsaGzpehS/
+2025-08-24 18:28:12,097 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C8XOrlNJwwo/
+2025-08-24 18:28:12,118 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DMYDFa6xixH/
+2025-08-24 18:28:12,119 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DEasijWJk1n/
+2025-08-24 18:28:12,120 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C9XX9CpJtjo/
+2025-08-24 18:28:12,122 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DF-lvAmpiSj/
+2025-08-24 18:28:12,124 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DCmfCIbJK1R/
+2025-08-24 18:28:12,125 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DIB2kXcxDd7/
+2025-08-24 18:28:12,127 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DJUdAU-ppaA/
+2025-08-24 18:28:12,130 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DDPuoeopUYU/
+2025-08-24 18:28:12,132 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DAlhv4XpgoD/
+2025-08-24 18:28:12,146 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DFmCRU6pWca/
+2025-08-24 18:28:12,155 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DBJpSLnJ2nm/
+2025-08-24 18:28:12,157 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C_RQVw5penI/
+2025-08-24 18:28:12,158 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DFJLYh3JBbI/
+2025-08-24 18:28:12,160 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DA3iWMOpaLr/
+2025-08-24 18:28:12,161 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C_3AJTXJzGT/
+2025-08-24 18:28:12,164 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DM5ZPdhu6B5/
+2025-08-24 18:28:12,165 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C_nrCswJ4Ih/
+2025-08-24 18:28:12,166 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DEVsbIYJixY/
+2025-08-24 18:28:12,168 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/C_dp3k1Jzct/
+2025-08-24 18:28:12,169 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C8AgstZJYie/
+2025-08-24 18:28:12,172 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DD136-cJgeo/
+2025-08-24 18:28:12,173 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C8cXjLmpK1_/
+2025-08-24 18:28:12,175 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DBXKVm4pLVr/
+2025-08-24 18:28:12,177 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DLbl-vOMWad/
+2025-08-24 18:28:12,178 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DNdjHaVRUlF/
+2025-08-24 18:28:12,180 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C7wy6EXpkkv/
+2025-08-24 18:28:12,181 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DEnC4HMpx4L/
+2025-08-24 18:28:12,183 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DETMApvJY5N/
+2025-08-24 18:28:12,184 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/C9GI7NJpy-s/
+2025-08-24 18:28:12,186 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/C7PG2M2OtT2/
+2025-08-24 18:28:12,187 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DCu7h4DJznH/
+2025-08-24 18:28:12,188 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C793fbBJMvx/
+2025-08-24 18:28:12,189 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DKK99uapsk2/
+2025-08-24 18:28:12,190 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C8sWok1KTM3/
+2025-08-24 18:28:12,191 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DJ7SmOvJDSx/
+2025-08-24 18:28:12,193 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DDkk75YJcyD/
+2025-08-24 18:28:12,194 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/C77RqVYJ-Cq/
+2025-08-24 18:28:12,194 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DHBrR9qp4MT/
+2025-08-24 18:28:12,195 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DEqsE_RpRbg/
+2025-08-24 18:28:12,196 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DEyFanup8_Q/
+2025-08-24 18:28:12,197 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DKflC8gpxJi/
+2025-08-24 18:28:12,198 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DJh-h_xpHsa/
+2025-08-24 18:28:12,199 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DJFDSyAJjPo/
+2025-08-24 18:28:12,201 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DAZAOa7p-1i/
+2025-08-24 18:28:12,201 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DK70TAbJV-L/
+2025-08-24 18:28:12,202 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DNDseAGuf41/
+2025-08-24 18:28:12,205 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DI_zepIpxHz/
+2025-08-24 18:28:12,206 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DDKlgklJnMQ/
+2025-08-24 18:28:12,206 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DIcsgGvJvcp/
+2025-08-24 18:28:12,207 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C_6RU3bJhwm/
+2025-08-24 18:28:12,208 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DL3RkBlp_M5/
+2025-08-24 18:28:12,209 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DNjHqYzpODg/
+2025-08-24 18:28:12,211 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/C7XHL04p-2M/
+2025-08-24 18:28:12,212 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DKNq-mapnKE/
+2025-08-24 18:28:12,213 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C_MxfJZJlVM/
+2025-08-24 18:28:12,214 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DB1kHompDIb/
+2025-08-24 18:28:12,215 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DLIGv1gM29O/
+2025-08-24 18:28:12,216 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DH8tupBpWp7/
+2025-08-24 18:28:12,217 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DDcnIunp1Vc/
+2025-08-24 18:28:12,218 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DFGmXHjpgiS/
+2025-08-24 18:28:12,220 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C_Y-3NSJEBk/
+2025-08-24 18:28:12,222 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DGTwtCYpnkk/
+2025-08-24 18:28:12,223 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DBwMrkEpeTz/
+2025-08-24 18:28:12,224 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/C_6-LfhpSJe/
+2025-08-24 18:28:12,225 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/C_T3rc_JSDU/
+2025-08-24 18:28:12,226 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C71zvJIJQwj/
+2025-08-24 18:28:12,228 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DFYJ6XJpah9/
+2025-08-24 18:28:12,230 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C8KUn1tpWnU/
+2025-08-24 18:28:12,232 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C9APHniOzlr/
+2025-08-24 18:28:12,234 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DMoet8IJYbN/
+2025-08-24 18:28:12,237 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DDITnzmpjxG/
+2025-08-24 18:28:12,239 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/C-0r2FKpiKb/
+2025-08-24 18:28:12,241 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DLA3l5fpnRX/
+2025-08-24 18:28:12,243 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DBOtRLRJ6C7/
+2025-08-24 18:28:12,245 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DLGaWGIMQv8/
+2025-08-24 18:28:12,247 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DBzNPfjJ6cI/
+2025-08-24 18:28:12,248 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C7caW-TpPl_/
+2025-08-24 18:28:12,249 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DKSFnN8ReSz/
+2025-08-24 18:28:12,252 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C-3Wn1QJUcs/
+2025-08-24 18:28:12,253 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/C9n65kJpnDb/
+2025-08-24 18:28:12,254 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/C909clqJueL/
+2025-08-24 18:28:12,254 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DImz4RRJMMb/
+2025-08-24 18:28:12,255 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DBm41IGpaHx/
+2025-08-24 18:28:12,256 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DBpHoCMp-Mc/
+2025-08-24 18:28:12,257 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DLDbDXhJGbI/
+2025-08-24 18:28:12,257 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DLsj85ip3qM/
+2025-08-24 18:28:12,259 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DF55h_ZpUW3/
+2025-08-24 18:28:12,260 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DJpRVDhpmhq/
+2025-08-24 18:28:12,261 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DJ4_EJgJbt3/
+2025-08-24 18:28:12,263 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DBHDMXGpozS/
+2025-08-24 18:28:12,264 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DBtqD35pD4l/
+2025-08-24 18:28:12,265 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DLVzWvbJCwM/
+2025-08-24 18:28:12,267 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DJKS3tLJUu9/
+2025-08-24 18:28:12,268 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DENtOpipwgh/
+2025-08-24 18:28:12,269 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DNIp_heuHAa/
+2025-08-24 18:28:12,271 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DH3w_JUJQF1/
+2025-08-24 18:28:12,272 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/C8M67vPJywY/
+2025-08-24 18:28:12,273 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C9vK-fbpCAK/
+2025-08-24 18:28:12,274 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DDuvqoeJWUE/
+2025-08-24 18:28:12,274 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/C_wplaxpLAV/
+2025-08-24 18:28:12,275 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/C-VTabzpEl3/
+2025-08-24 18:28:12,276 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DKAgokgplLH/
+2025-08-24 18:28:12,278 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C96M77RJGB2/
+2025-08-24 18:28:12,278 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DL8knV0pCEY/
+2025-08-24 18:28:12,279 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DCPvuAWJ_pj/
+2025-08-24 18:28:12,280 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DIL-0NOx3xU/
+2025-08-24 18:28:12,281 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DJZz3nLpoKn/
+2025-08-24 18:28:12,282 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C9yU2hlJzO4/
+2025-08-24 18:28:12,284 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DBMI2WVM5SV/
+2025-08-24 18:28:12,286 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DMVYXt0uXv9/
+2025-08-24 18:28:12,287 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DNVxLhxuTsI/
+2025-08-24 18:28:12,288 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DFAxFdSp0ns/
+2025-08-24 18:28:12,288 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DI7hrDkJkWG/
+2025-08-24 18:28:12,290 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DD8OcOYJ16q/
+2025-08-24 18:28:12,290 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DLIO-4cOK_q/
+2025-08-24 18:28:12,292 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DIXZMw0p_DE/
+2025-08-24 18:28:12,293 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DL0s_djJqiR/
+2025-08-24 18:28:12,294 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DHwZ_5op7QW/
+2025-08-24 18:28:12,297 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C_G_msEpEJ_/
+2025-08-24 18:28:12,298 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DHmi7wKpZrc/
+2025-08-24 18:28:12,299 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DMEdmNHJt7g/
+2025-08-24 18:28:12,301 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DCKIS14Jw9W/
+2025-08-24 18:28:12,302 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C_obv_2JeWB/
+2025-08-24 18:28:12,303 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DB4i1BbJe4r/
+2025-08-24 18:28:12,305 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DHPPgTvpEwF/
+2025-08-24 18:28:12,306 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DKC9UwVSwmA/
+2025-08-24 18:28:12,307 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DDn2Ip0J7Wm/
+2025-08-24 18:28:12,308 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DCHeMo4Jttp/
+2025-08-24 18:28:12,309 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DC7Nz0mp8OI/
+2025-08-24 18:28:12,309 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DM0EkC1O6Eq/
+2025-08-24 18:28:12,310 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DIwJC-yxzfu/
+2025-08-24 18:28:12,311 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DMaigi7O5Pc/
+2025-08-24 18:28:12,312 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DKiMTqusJe0/
+2025-08-24 18:28:12,313 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DHMO-l7p6hf/
+2025-08-24 18:28:12,313 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DMNnasgOtmR/
+2025-08-24 18:28:12,314 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DKxPX6CJ0LI/
+2025-08-24 18:28:12,315 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DJCiZmcpKqX/
+2025-08-24 18:28:12,316 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DFD5Zo0p6n1/
+2025-08-24 18:28:12,317 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DEvyM7rpjan/
+2025-08-24 18:28:12,318 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C8pkHrqK4-s/
+2025-08-24 18:28:12,318 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DLnrCP_p59v/
+2025-08-24 18:28:12,319 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C8P18uCJToB/
+2025-08-24 18:28:12,320 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DMiL1hUOfnB/
+2025-08-24 18:28:12,321 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C7UQniiuYNT/
+2025-08-24 18:28:12,322 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DDhjULSpQEF/
+2025-08-24 18:28:12,322 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DJxVBZvJ5IU/
+2025-08-24 18:28:12,323 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/C7jjUIau1KF/
+2025-08-24 18:28:12,324 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DMF2tKJOMYY/
+2025-08-24 18:28:12,325 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DEIpUl2pbBd/
+2025-08-24 18:28:12,326 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/C8HtZzxpER3/
+2025-08-24 18:28:12,326 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C7M3zKJJ2eB/
+2025-08-24 18:28:12,327 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/C_wBQbQJKJR/
+2025-08-24 18:28:12,328 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C7P7wQXpEgb/
+2025-08-24 18:28:12,329 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DK5eiqgpu2u/
+2025-08-24 18:28:12,330 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DJ2wvBop3SW/
+2025-08-24 18:28:12,332 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DLTQDxrp9Gd/
+2025-08-24 18:28:12,333 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DHTe_w6RAp6/
+2025-08-24 18:28:12,334 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DCAKxWRJUZv/
+2025-08-24 18:28:12,335 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DL6EPR-sdmH/
+2025-08-24 18:28:12,337 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DB9KX6OpvPi/
+2025-08-24 18:28:12,339 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DFDZ1FgJEdI/
+2025-08-24 18:28:12,340 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DEDlg0gpQf-/
+2025-08-24 18:28:12,341 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DL-reO9pZq5/
+2025-08-24 18:28:12,342 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DK208qhJGZF/
+2025-08-24 18:28:12,343 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DBg5EAppNJB/
+2025-08-24 18:28:12,345 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/C82jwMoJkMt/
+2025-08-24 18:28:12,346 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C_mNEuDJp8Z/
+2025-08-24 18:28:12,347 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C_XC16CO4FO/
+2025-08-24 18:28:12,348 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C9gWJa7J5Yp/
+2025-08-24 18:28:12,349 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DGeVCqUptOg/
+2025-08-24 18:28:12,350 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DDVBOJ_JaTQ/
+2025-08-24 18:28:12,351 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DF8NtybpZck/
+2025-08-24 18:28:12,352 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DAWGPgrpHZS/
+2025-08-24 18:28:12,353 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DAi88xRJvv0/
+2025-08-24 18:28:12,354 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DLK_e9Bpk81/
+2025-08-24 18:28:12,355 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DFViTsvp_L5/
+2025-08-24 18:28:12,356 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DDqK6VqJEzj/
+2025-08-24 18:28:12,357 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DGD8AhaJUyL/
+2025-08-24 18:28:12,359 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DBZNDJ5JxcQ/
+2025-08-24 18:28:12,360 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DCUYfCsJPrm/
+2025-08-24 18:28:12,361 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C-Y2zxcJ_n6/
+2025-08-24 18:28:12,362 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C-AjeO0JGBO/
+2025-08-24 18:28:12,363 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DHqltOkx0Bk/
+2025-08-24 18:28:12,364 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/C7R0FjGpXN-/
+2025-08-24 18:28:12,365 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DAFKd_2pYbQ/
+2025-08-24 18:28:12,366 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DFoHzRiJznw/
+2025-08-24 18:28:12,367 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C_x05bmJlpR/
+2025-08-24 18:28:12,368 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DArT11Rp6YJ/
+2025-08-24 18:28:12,370 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DIPTXHJJNG0/
+2025-08-24 18:28:12,371 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DG5sftYxsLD/
+2025-08-24 18:28:12,372 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DEtGdjzpYFX/
+2025-08-24 18:28:12,373 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C8FJXuBJx5D/
+2025-08-24 18:28:12,374 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DIkPhFlpgWj/
+2025-08-24 18:28:12,375 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DAw8_Rgpqjv/
+2025-08-24 18:28:12,375 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DFyPvXuJSj5/
+2025-08-24 18:28:12,376 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DKkeLQNJqhJ/
+2025-08-24 18:28:12,377 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C9ktAAVJR5g/
+2025-08-24 18:28:12,380 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/C7rsysVpJEg/
+2025-08-24 18:28:12,381 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DCZ2oZfJB0h/
+2025-08-24 18:28:12,382 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C_BuxLnpYVU/
+2025-08-24 18:28:12,384 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/C-8DxO3pib_/
+2025-08-24 18:28:12,385 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DMIsc29xRE_/
+2025-08-24 18:28:12,386 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/C_qNk8yJShk/
+2025-08-24 18:28:12,389 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DDaO9zqJ2Q4/
+2025-08-24 18:28:12,391 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DLQjgvkJIfJ/
+2025-08-24 18:28:12,392 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DCfTERGJDlq/
+2025-08-24 18:28:12,394 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DHhl6lupqSw/
+2025-08-24 18:28:12,396 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DJ9rBrxpJ5X/
+2025-08-24 18:28:12,397 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C9r-wE9JQRv/
+2025-08-24 18:28:12,398 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DNg44bdJmuB/
+2025-08-24 18:28:12,399 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DJPnRfEptJB/
+2025-08-24 18:28:12,402 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DE5Urqrp2-s/
+2025-08-24 18:28:12,404 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DDC0kC7pWJ3/
+2025-08-24 18:28:12,406 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DCpSKbjpxMS/
+2025-08-24 18:28:12,407 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DNobDbCNGrb/
+2025-08-24 18:28:12,409 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DGRU0_kpZdh/
+2025-08-24 18:28:12,410 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DFqPQ3ZJEi_/
+2025-08-24 18:28:12,411 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C8SWL0qp4yU/
+2025-08-24 18:28:12,412 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DJM8cSJJ0cC/
+2025-08-24 18:28:12,413 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DEAnLc7JTMH/
+2025-08-24 18:28:12,413 - INFO - Opening source: https://www.instagram.com/sherrihill/tagged/
+2025-08-24 18:28:12,462 - ERROR - Fatal error:
+Traceback (most recent call last):
+  File "C:\Users\YourStory\PycharmProjects\DTLA_2\sample.py", line 429, in main
+    driver.get(src)
+  File "C:\Users\YourStory\PycharmProjects\DTLA_2\.venv\lib\site-packages\selenium\webdriver\remote\webdriver.py", line 483, in get
+    self.execute(Command.GET, {"url": url})
+  File "C:\Users\YourStory\PycharmProjects\DTLA_2\.venv\lib\site-packages\selenium\webdriver\remote\webdriver.py", line 458, in execute
+    self.error_handler.check_response(response)
+  File "C:\Users\YourStory\PycharmProjects\DTLA_2\.venv\lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.InvalidSessionIdException: Message: Tried to run command without establishing a connection; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+
+
+2025-08-24 19:07:45,045 - INFO - ====== WebDriver manager ======
+2025-08-24 19:07:47,360 - INFO - Get LATEST geckodriver version for 142.0 firefox
+2025-08-24 19:07:47,808 - INFO - Get LATEST geckodriver version for 142.0 firefox
+2025-08-24 19:07:47,946 - INFO - Driver [C:\Users\YourStory\.wdm\drivers\geckodriver\win64\v0.36.0\geckodriver.exe] found in cache
+2025-08-24 19:10:53,067 - INFO - Opening source: https://www.instagram.com/sherrihill/
+2025-08-24 19:12:36,525 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DNMAi8Qp0ad/
+2025-08-24 19:12:58,458 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DMiL1hUOfnB/
+2025-08-24 19:13:20,348 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DLDbDXhJGbI/
+2025-08-24 19:13:23,741 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DAi88xRJvv0/
+2025-08-24 19:13:23,746 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/C77RqVYJ-Cq/
+2025-08-24 19:13:23,767 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DHEkPzlJfix/
+2025-08-24 19:13:23,769 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C8XOrlNJwwo/
+2025-08-24 19:13:23,771 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DHPPgTvpEwF/
+2025-08-24 19:13:23,774 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C8AgstZJYie/
+2025-08-24 19:13:23,777 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DNQi9I-OxFy/
+2025-08-24 19:13:23,779 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DHhl6lupqSw/
+2025-08-24 19:13:23,782 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DFD5Zo0p6n1/
+2025-08-24 19:13:23,786 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DLIGv1gM29O/
+2025-08-24 19:13:23,788 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DLnrCP_p59v/
+2025-08-24 19:13:23,790 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/C_wBQbQJKJR/
+2025-08-24 19:13:23,792 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DL6EPR-sdmH/
+2025-08-24 19:13:23,794 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DHXMf5Gpf-l/
+2025-08-24 19:13:23,796 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DLNsnH5J_uI/
+2025-08-24 19:13:23,799 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DKp12qyJ4O9/
+2025-08-24 19:13:23,801 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DDVBOJ_JaTQ/
+2025-08-24 19:13:23,804 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/C-VTabzpEl3/
+2025-08-24 19:13:23,806 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C_6RU3bJhwm/
+2025-08-24 19:13:23,808 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DEasijWJk1n/
+2025-08-24 19:13:23,810 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DAZAOa7p-1i/
+2025-08-24 19:13:23,812 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/C8ChIKaJzS1/
+2025-08-24 19:13:23,813 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DM5ZPdhu6B5/
+2025-08-24 19:13:23,815 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DEDlg0gpQf-/
+2025-08-24 19:13:23,817 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C_3AJTXJzGT/
+2025-08-24 19:13:23,819 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DJKS3tLJUu9/
+2025-08-24 19:13:23,821 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C-3Wn1QJUcs/
+2025-08-24 19:13:23,823 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DDITnzmpjxG/
+2025-08-24 19:13:23,825 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DMBDidIpZT3/
+2025-08-24 19:13:23,827 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DLihU-KJzf7/
+2025-08-24 19:13:23,830 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DFAxFdSp0ns/
+2025-08-24 19:13:23,832 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DFiPVLAJMxj/
+2025-08-24 19:13:23,834 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C-N3Qmkpkag/
+2025-08-24 19:13:23,836 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DKVLTWspKpz/
+2025-08-24 19:13:23,838 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DCrnhlEJRFW/
+2025-08-24 19:13:23,840 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DDhjULSpQEF/
+2025-08-24 19:13:23,842 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DJ9rBrxpJ5X/
+2025-08-24 19:13:23,845 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DEh-X4ypyfK/
+2025-08-24 19:13:23,847 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/C-8DxO3pib_/
+2025-08-24 19:13:23,849 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DHzl9trp127/
+2025-08-24 19:13:23,851 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/C82jwMoJkMt/
+2025-08-24 19:13:23,853 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DEIpUl2pbBd/
+2025-08-24 19:13:23,855 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C_9TDlwJlFa/
+2025-08-24 19:13:23,858 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DAO-ztCp51O/
+2025-08-24 19:13:23,860 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DFqPQ3ZJEi_/
+2025-08-24 19:13:23,861 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DJxVBZvJ5IU/
+2025-08-24 19:13:23,863 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DNIp_heuHAa/
+2025-08-24 19:13:23,866 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/C_dp3k1Jzct/
+2025-08-24 19:13:23,867 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/C7rsysVpJEg/
+2025-08-24 19:13:23,869 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C-d7Q9UxGdU/
+2025-08-24 19:13:23,871 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C_tpXo7Jixe/
+2025-08-24 19:13:23,874 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C8sWok1KTM3/
+2025-08-24 19:13:23,878 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DAlhv4XpgoD/
+2025-08-24 19:13:23,881 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DM0EkC1O6Eq/
+2025-08-24 19:13:23,885 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DC7Nz0mp8OI/
+2025-08-24 19:13:23,887 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DJZz3nLpoKn/
+2025-08-24 19:13:23,888 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DK70TAbJV-L/
+2025-08-24 19:13:23,890 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DMlVACYJYWL/
+2025-08-24 19:13:23,893 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DCpSKbjpxMS/
+2025-08-24 19:13:23,897 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C793fbBJMvx/
+2025-08-24 19:13:23,900 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DLlIF7dpKAF/
+2025-08-24 19:13:23,902 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DENtOpipwgh/
+2025-08-24 19:13:23,905 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C9vK-fbpCAK/
+2025-08-24 19:13:23,908 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DMtK90Qp7vQ/
+2025-08-24 19:13:23,910 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DJr2oxmpYrT/
+2025-08-24 19:13:23,914 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/C909clqJueL/
+2025-08-24 19:13:23,918 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C85QugcJrWb/
+2025-08-24 19:13:23,921 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DGvmqjWJw30/
+2025-08-24 19:13:23,924 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DHZrjzdJS0z/
+2025-08-24 19:13:23,926 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/C8Udbk6pm5U/
+2025-08-24 19:13:23,927 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DKSFnN8ReSz/
+2025-08-24 19:13:23,928 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DHTe_w6RAp6/
+2025-08-24 19:13:23,930 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DJCiZmcpKqX/
+2025-08-24 19:13:23,931 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DFoHzRiJznw/
+2025-08-24 19:13:23,933 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DDC0kC7pWJ3/
+2025-08-24 19:13:23,934 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DDKlgklJnMQ/
+2025-08-24 19:13:23,936 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DBtqD35pD4l/
+2025-08-24 19:13:23,938 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DKscFXjp4Vw/
+2025-08-24 19:13:23,940 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DMNnasgOtmR/
+2025-08-24 19:13:23,941 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DC4tntvpy96/
+2025-08-24 19:13:23,943 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DD4oIm7JsB9/
+2025-08-24 19:13:23,944 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DHwZ_5op7QW/
+2025-08-24 19:13:23,945 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C_O667SpmGp/
+2025-08-24 19:13:23,947 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DFLU2-wJ9yM/
+2025-08-24 19:13:23,948 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DAoRbzDpKeH/
+2025-08-24 19:13:23,949 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/C8ZzSbdJFL-/
+2025-08-24 19:13:23,951 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DNg44bdJmuB/
+2025-08-24 19:13:23,952 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DAFKd_2pYbQ/
+2025-08-24 19:13:23,954 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DIcsgGvJvcp/
+2025-08-24 19:13:23,955 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DF-lvAmpiSj/
+2025-08-24 19:13:23,956 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C98ulchpiic/
+2025-08-24 19:13:23,958 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C8KUn1tpWnU/
+2025-08-24 19:13:23,959 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DA3iWMOpaLr/
+2025-08-24 19:13:23,960 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DB1kHompDIb/
+2025-08-24 19:13:23,961 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DNVxLhxuTsI/
+2025-08-24 19:13:23,962 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C8gLMGOOwhy/
+2025-08-24 19:13:23,963 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DEdSWczJsOe/
+2025-08-24 19:13:23,964 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DKC9UwVSwmA/
+2025-08-24 19:13:23,965 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DFmCRU6pWca/
+2025-08-24 19:13:23,965 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DEGSHrcJ3jQ/
+2025-08-24 19:13:23,966 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DEAnLc7JTMH/
+2025-08-24 19:13:23,967 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DBeEeyDpfkA/
+2025-08-24 19:13:23,968 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/C-nTyOVpX9x/
+2025-08-24 19:13:23,969 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/C-0r2FKpiKb/
+2025-08-24 19:13:23,971 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DKxPX6CJ0LI/
+2025-08-24 19:13:23,973 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DMYDFa6xixH/
+2025-08-24 19:13:23,975 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C_JdfDmJ1mu/
+2025-08-24 19:13:23,977 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/C_qNk8yJShk/
+2025-08-24 19:13:23,978 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DIrvagEpRID/
+2025-08-24 19:13:23,979 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DEf7Cq_JgPh/
+2025-08-24 19:13:23,981 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DJFDSyAJjPo/
+2025-08-24 19:13:23,983 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DJuI-zwJ5o0/
+2025-08-24 19:13:23,984 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DLsj85ip3qM/
+2025-08-24 19:13:23,985 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C7uhee3p9cz/
+2025-08-24 19:13:23,987 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DDaO9zqJ2Q4/
+2025-08-24 19:13:23,988 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DL8knV0pCEY/
+2025-08-24 19:13:23,990 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DKISTFpJX8_/
+2025-08-24 19:13:23,991 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DAbsaGzpehS/
+2025-08-24 19:13:23,992 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DImz4RRJMMb/
+2025-08-24 19:13:23,994 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DKvDJ9kJM6Z/
+2025-08-24 19:13:23,997 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DARVUAOpkQy/
+2025-08-24 19:13:23,998 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DBg5EAppNJB/
+2025-08-24 19:13:24,000 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DB6xnEbJ6K-/
+2025-08-24 19:13:24,002 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C_Ex73sp3HD/
+2025-08-24 19:13:24,004 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DLQjgvkJIfJ/
+2025-08-24 19:13:24,005 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DI_zepIpxHz/
+2025-08-24 19:13:24,007 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DMEdmNHJt7g/
+2025-08-24 19:13:24,008 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DIK5f78ODnw/
+2025-08-24 19:13:24,009 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C-G-TJJpie9/
+2025-08-24 19:13:24,011 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DLdt7M7pRoA/
+2025-08-24 19:13:24,012 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DIkPhFlpgWj/
+2025-08-24 19:13:24,013 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DBXKVm4pLVr/
+2025-08-24 19:13:24,014 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DDqK6VqJEzj/
+2025-08-24 19:13:24,015 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DBJpSLnJ2nm/
+2025-08-24 19:13:24,017 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DFDZ1FgJEdI/
+2025-08-24 19:13:24,018 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DBm41IGpaHx/
+2025-08-24 19:13:24,019 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DJ0JRw0pp-D/
+2025-08-24 19:13:24,020 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DHtRkiqpkrp/
+2025-08-24 19:13:24,021 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C8zxnJKpSY_/
+2025-08-24 19:13:24,023 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DLA3l5fpnRX/
+2025-08-24 19:13:24,024 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DIL-0NOx3xU/
+2025-08-24 19:13:24,025 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DDuvqoeJWUE/
+2025-08-24 19:13:24,026 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C7wy6EXpkkv/
+2025-08-24 19:13:24,027 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DK5eiqgpu2u/
+2025-08-24 19:13:24,029 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DDSlk-2pYV0/
+2025-08-24 19:13:24,030 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DDX2ZO5pQRL/
+2025-08-24 19:13:24,033 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DC2gQCPJz-3/
+2025-08-24 19:13:24,034 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DIB2kXcxDd7/
+2025-08-24 19:13:24,037 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DGlQz4qJWtR/
+2025-08-24 19:13:24,038 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DLVzWvbJCwM/
+2025-08-24 19:13:24,039 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DL0s_djJqiR/
+2025-08-24 19:13:24,040 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DI4TDSKpdiV/
+2025-08-24 19:13:24,041 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DMxpYEvOaa3/
+2025-08-24 19:13:24,044 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DAtuvXqpYXr/
+2025-08-24 19:13:24,045 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DJPnRfEptJB/
+2025-08-24 19:13:24,046 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DJ4_EJgJbt3/
+2025-08-24 19:13:24,047 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DCcYZpQJFPZ/
+2025-08-24 19:13:24,049 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C9L4hK-pgMs/
+2025-08-24 19:13:24,051 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C_nrCswJ4Ih/
+2025-08-24 19:13:24,052 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DBHDMXGpozS/
+2025-08-24 19:13:24,054 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DA_kcHZp_rP/
+2025-08-24 19:13:24,055 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DF8NtybpZck/
+2025-08-24 19:13:24,058 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DFtM8EcpU5U/
+2025-08-24 19:13:24,060 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DGTwtCYpnkk/
+2025-08-24 19:13:24,061 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DBOtRLRJ6C7/
+2025-08-24 19:13:24,061 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DBEM_1npTrT/
+2025-08-24 19:13:24,064 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DDcnIunp1Vc/
+2025-08-24 19:13:24,064 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DGMAx6Ppp5g/
+2025-08-24 19:13:24,065 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/C9n65kJpnDb/
+2025-08-24 19:13:24,066 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C_RQVw5penI/
+2025-08-24 19:13:24,067 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DDFS2r-JGlr/
+2025-08-24 19:13:24,070 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/C878HDFp1Ji/
+2025-08-24 19:13:24,071 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DCW81S5JgBL/
+2025-08-24 19:13:24,072 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C9gWJa7J5Yp/
+2025-08-24 19:13:24,073 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DIITdO5umXz/
+2025-08-24 19:13:24,074 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DKiMTqusJe0/
+2025-08-24 19:13:24,075 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DNDseAGuf41/
+2025-08-24 19:13:24,077 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DGD8AhaJUyL/
+2025-08-24 19:13:24,079 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/C9clsvHJpCS/
+2025-08-24 19:13:24,081 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DCz8Y8SJaXR/
+2025-08-24 19:13:24,083 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DNuHMCbWPIm/
+2025-08-24 19:13:24,084 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/C7zSgQNpzng/
+2025-08-24 19:13:24,086 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DFYJ6XJpah9/
+2025-08-24 19:13:24,087 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DEYOewPpsXk/
+2025-08-24 19:13:24,088 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DA6T5uxpKb1/
+2025-08-24 19:13:24,089 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/C_wplaxpLAV/
+2025-08-24 19:13:24,090 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DKK99uapsk2/
+2025-08-24 19:13:24,091 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C9XX9CpJtjo/
+2025-08-24 19:13:24,092 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DCUYfCsJPrm/
+2025-08-24 19:13:24,094 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DHBrR9qp4MT/
+2025-08-24 19:13:24,095 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DJM8cSJJ0cC/
+2025-08-24 19:13:24,096 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DCNDDpVpGOG/
+2025-08-24 19:13:24,097 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DH3w_JUJQF1/
+2025-08-24 19:13:24,099 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DHeh8v-pYQm/
+2025-08-24 19:13:24,101 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DEkn2oBpX-P/
+2025-08-24 19:13:24,103 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DE1ABbApODb/
+2025-08-24 19:13:24,105 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DG5sftYxsLD/
+2025-08-24 19:13:24,107 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DIfFCzmJUBs/
+2025-08-24 19:13:24,108 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DCZ2oZfJB0h/
+2025-08-24 19:13:24,111 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DJj5Q3rpQMg/
+2025-08-24 19:13:24,113 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C_obv_2JeWB/
+2025-08-24 19:13:24,114 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DKkeLQNJqhJ/
+2025-08-24 19:13:24,117 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C_MxfJZJlVM/
+2025-08-24 19:13:24,118 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C-_FINGJ7tm/
+2025-08-24 19:13:24,120 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DKdEEPJpEp9/
+2025-08-24 19:13:24,122 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C9ktAAVJR5g/
+2025-08-24 19:13:24,123 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DMoet8IJYbN/
+2025-08-24 19:13:24,125 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C_rGM84puZO/
+2025-08-24 19:13:24,127 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DATgiorJDr0/
+2025-08-24 19:13:24,129 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DAeYqPdp6U8/
+2025-08-24 19:13:24,131 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DEVsbIYJixY/
+2025-08-24 19:13:24,133 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DDNBVWuJPBL/
+2025-08-24 19:13:24,134 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DGBWWe1JNQR/
+2025-08-24 19:13:24,136 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DF1acz6Jo58/
+2025-08-24 19:13:24,138 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DCkcfklJy8v/
+2025-08-24 19:13:24,140 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/C9GI7NJpy-s/
+2025-08-24 19:13:24,141 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DFT0g0apEkR/
+2025-08-24 19:13:24,143 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DG-xzrhxYUC/
+2025-08-24 19:13:24,144 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DBZNDJ5JxcQ/
+2025-08-24 19:13:24,146 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DCKIS14Jw9W/
+2025-08-24 19:13:24,148 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C93k9JGJf4U/
+2025-08-24 19:13:24,151 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DGeVCqUptOg/
+2025-08-24 19:13:24,152 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DEqsE_RpRbg/
+2025-08-24 19:13:24,154 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DKnd8uAp3wN/
+2025-08-24 19:13:24,155 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DEtGdjzpYFX/
+2025-08-24 19:13:24,156 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DETMApvJY5N/
+2025-08-24 19:13:24,157 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C-ktrfwpjMl/
+2025-08-24 19:13:24,158 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DLbl-vOMWad/
+2025-08-24 19:13:24,159 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DDkk75YJcyD/
+2025-08-24 19:13:24,159 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DMQ4MosJ-OK/
+2025-08-24 19:13:24,160 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/C8nNz93pCGR/
+2025-08-24 19:13:24,161 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DLGaWGIMQv8/
+2025-08-24 19:13:24,163 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DBwMrkEpeTz/
+2025-08-24 19:13:24,164 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C8kn_yfqvtS/
+2025-08-24 19:13:24,165 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/C-vOl_xJDrH/
+2025-08-24 19:13:24,166 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DCmfCIbJK1R/
+2025-08-24 19:13:24,167 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C8SWL0qp4yU/
+2025-08-24 19:13:24,168 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DCu7h4DJznH/
+2025-08-24 19:13:24,169 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DEvyM7rpjan/
+2025-08-24 19:13:24,170 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DFdJba0pGAf/
+2025-08-24 19:13:24,171 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DIPTXHJJNG0/
+2025-08-24 19:13:24,172 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DGqM3ZIJVJE/
+2025-08-24 19:13:24,173 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DL3RkBlp_M5/
+2025-08-24 19:13:24,173 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DFGmXHjpgiS/
+2025-08-24 19:13:24,174 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DK0MI8rJkKI/
+2025-08-24 19:13:24,175 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DGRU0_kpZdh/
+2025-08-24 19:13:24,176 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C-Y2zxcJ_n6/
+2025-08-24 19:13:24,176 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DMLelpEJ9H8/
+2025-08-24 19:13:24,177 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/C-gnjPtJSD1/
+2025-08-24 19:13:24,178 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DJ2wvBop3SW/
+2025-08-24 19:13:24,179 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C_BuxLnpYVU/
+2025-08-24 19:13:24,180 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DArT11Rp6YJ/
+2025-08-24 19:13:24,181 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DALvxDDpUfA/
+2025-08-24 19:13:24,184 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DJmVfVQR2W9/
+2025-08-24 19:13:24,185 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/C_6-LfhpSJe/
+2025-08-24 19:13:24,186 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DDPuoeopUYU/
+2025-08-24 19:13:24,188 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DKP4RoxJ3vp/
+2025-08-24 19:13:24,189 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C_oGRGQppE3/
+2025-08-24 19:13:24,190 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DAWGPgrpHZS/
+2025-08-24 19:13:24,191 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DB4i1BbJe4r/
+2025-08-24 19:13:24,192 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C9APHniOzlr/
+2025-08-24 19:13:24,193 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DE5Urqrp2-s/
+2025-08-24 19:13:24,194 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C9yU2hlJzO4/
+2025-08-24 19:13:24,195 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DJh-h_xpHsa/
+2025-08-24 19:13:24,196 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DCp87QpJkAh/
+2025-08-24 19:13:24,196 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DLqUXqjJ6el/
+2025-08-24 19:13:24,197 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DISe3W9JRqY/
+2025-08-24 19:13:24,199 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DCEy3dMJ2b4/
+2025-08-24 19:13:24,199 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C8FJXuBJx5D/
+2025-08-24 19:13:24,200 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C_mNEuDJp8Z/
+2025-08-24 19:13:24,201 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DHJbk9mpuN7/
+2025-08-24 19:13:24,202 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DKAgokgplLH/
+2025-08-24 19:13:24,204 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DKF1T-_pGBq/
+2025-08-24 19:13:24,205 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DK-G1nlJo-E/
+2025-08-24 19:13:24,206 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DIZ8ZAapIIt/
+2025-08-24 19:13:24,206 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DI7hrDkJkWG/
+2025-08-24 19:13:24,207 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DLxurl-JUx_/
+2025-08-24 19:13:24,208 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DBMI2WVM5SV/
+2025-08-24 19:13:24,209 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DK208qhJGZF/
+2025-08-24 19:13:24,210 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DG01ntXJVy9/
+2025-08-24 19:13:24,211 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DIwJC-yxzfu/
+2025-08-24 19:13:24,212 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DMfnflnunal/
+2025-08-24 19:13:24,213 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DNrFXgIUhWc/
+2025-08-24 19:13:24,213 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DCR3kdZpyUb/
+2025-08-24 19:13:24,214 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C_x05bmJlpR/
+2025-08-24 19:13:24,216 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/C_i7-E1JPEH/
+2025-08-24 19:13:24,217 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DD8OcOYJ16q/
+2025-08-24 19:13:24,217 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DAHvTtHpaFE/
+2025-08-24 19:13:24,218 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DD-JPTlJWkT/
+2025-08-24 19:13:24,219 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DB9KX6OpvPi/
+2025-08-24 19:13:24,220 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C75FX5CJqMl/
+2025-08-24 19:13:24,222 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DJSDYJgpF_E/
+2025-08-24 19:13:24,223 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DFOp3lUpjpy/
+2025-08-24 19:13:24,225 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DIUgaO8pA4k/
+2025-08-24 19:13:24,226 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DMqcxhdp0Rs/
+2025-08-24 19:13:24,226 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/C8iHsD8JUTB/
+2025-08-24 19:13:24,227 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DFyPvXuJSj5/
+2025-08-24 19:13:24,228 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DHMO-l7p6hf/
+2025-08-24 19:13:24,229 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DF55h_ZpUW3/
+2025-08-24 19:13:24,231 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DMF2tKJOMYY/
+2025-08-24 19:13:24,232 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DMVYXt0uXv9/
+2025-08-24 19:13:24,233 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DCh0JFhJEb0/
+2025-08-24 19:13:24,234 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DHGwD0PpVmI/
+2025-08-24 19:13:24,235 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DBbgtTCJ_Fi/
+2025-08-24 19:13:24,236 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/C8vAUFMKGLl/
+2025-08-24 19:13:24,237 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DJ7SmOvJDSx/
+2025-08-24 19:13:24,238 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C8pkHrqK4-s/
+2025-08-24 19:13:24,239 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DDsAsoZpGPD/
+2025-08-24 19:13:24,240 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DJHkIq9JBia/
+2025-08-24 19:13:24,241 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C-QuLv_JC46/
+2025-08-24 19:13:24,243 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DIhabHWJ660/
+2025-08-24 19:13:24,244 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DLvowR5p2Xq/
+2025-08-24 19:13:24,245 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DIzB5TSJNox/
+2025-08-24 19:13:24,246 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DCHeMo4Jttp/
+2025-08-24 19:13:24,247 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DNY4B4FpXXS/
+2025-08-24 19:13:24,249 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C9i4GX-JeXc/
+2025-08-24 19:13:24,250 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DHqltOkx0Bk/
+2025-08-24 19:13:24,251 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DDyETjyp9YZ/
+2025-08-24 19:13:24,252 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DBpHoCMp-Mc/
+2025-08-24 19:13:24,253 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C-AjeO0JGBO/
+2025-08-24 19:13:24,254 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DD136-cJgeo/
+2025-08-24 19:13:24,255 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C-sec9LpVHp/
+2025-08-24 19:13:24,257 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DMIsc29xRE_/
+2025-08-24 19:13:24,257 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DJXLjuMpe-q/
+2025-08-24 19:13:24,258 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DL-reO9pZq5/
+2025-08-24 19:13:24,259 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DGOIds7Jn2k/
+2025-08-24 19:13:24,260 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/C8HtZzxpER3/
+2025-08-24 19:13:24,261 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C9Q60ufJomp/
+2025-08-24 19:13:24,262 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DLYVBq7JQhD/
+2025-08-24 19:13:24,263 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DE77XPOpaa5/
+2025-08-24 19:13:24,264 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/C-bmra9xe6I/
+2025-08-24 19:13:24,266 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DA9Bb2FJ9YC/
+2025-08-24 19:13:24,266 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DBzNPfjJ6cI/
+2025-08-24 19:13:24,267 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DGG896TpORe/
+2025-08-24 19:13:24,269 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C8P18uCJToB/
+2025-08-24 19:13:24,270 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DI-AfZvJcid/
+2025-08-24 19:13:24,271 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DFf12x8JZWD/
+2025-08-24 19:13:24,272 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C96M77RJGB2/
+2025-08-24 19:13:24,273 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DKNq-mapnKE/
+2025-08-24 19:13:24,275 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DKaNfvSJys8/
+2025-08-24 19:13:24,276 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/C_T3rc_JSDU/
+2025-08-24 19:13:24,277 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C_XC16CO4FO/
+2025-08-24 19:13:24,279 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/C9Tdj3jJRSC/
+2025-08-24 19:13:24,280 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DI14flzpoa2/
+2025-08-24 19:13:24,282 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DBrN5hVpnBI/
+2025-08-24 19:13:24,283 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DFJLYh3JBbI/
+2025-08-24 19:13:24,286 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DIt04AoJYgA/
+2025-08-24 19:13:24,287 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DLK_e9Bpk81/
+2025-08-24 19:13:24,288 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C-yJQBMJVmP/
+2025-08-24 19:13:24,289 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DKflC8gpxJi/
+2025-08-24 19:13:24,291 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C_G_msEpEJ_/
+2025-08-24 19:13:24,292 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DJcb5I0pTC4/
+2025-08-24 19:13:24,295 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DBkK9KlpVhL/
+2025-08-24 19:13:24,296 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C_Y-3NSJEBk/
+2025-08-24 19:13:24,298 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DFB_TIFp1Ax/
+2025-08-24 19:13:24,300 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DLIO-4cOK_q/
+2025-08-24 19:13:24,302 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DFQ1bYhp8mA/
+2025-08-24 19:13:24,304 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DJe4g5zpQsN/
+2025-08-24 19:13:24,306 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C_1ESjEpf4f/
+2025-08-24 19:13:24,308 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DHmi7wKpZrc/
+2025-08-24 19:13:24,310 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DCxYYn7pFLc/
+2025-08-24 19:13:24,311 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DGgtHWYJs7b/
+2025-08-24 19:13:24,312 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DIEpA4_pz0a/
+2025-08-24 19:13:24,314 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DKYNpfcpZNC/
+2025-08-24 19:13:24,317 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DAw8_Rgpqjv/
+2025-08-24 19:13:24,318 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DFViTsvp_L5/
+2025-08-24 19:13:24,321 - WARNING - Skipping broken/private: https://www.instagram.com/settyapp/reel/DIwZ_UnOpCv/
+2025-08-24 19:13:24,322 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DLgghbiOh5g/
+2025-08-24 19:13:24,323 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DGWwemGJ7l6/
+2025-08-24 19:13:24,323 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DH8tupBpWp7/
+2025-08-24 19:13:24,325 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DEQLWL6JZG9/
+2025-08-24 19:13:24,326 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DIXZMw0p_DE/
+2025-08-24 19:13:24,327 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DBRWNVCp2RQ/
+2025-08-24 19:13:24,328 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DCfTERGJDlq/
+2025-08-24 19:13:24,330 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DNdjHaVRUlF/
+2025-08-24 19:13:24,331 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DJpRVDhpmhq/
+2025-08-24 19:13:24,333 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DDn2Ip0J7Wm/
+2025-08-24 19:13:24,334 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DEyFanup8_Q/
+2025-08-24 19:13:24,337 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DDADPBrpSlH/
+2025-08-24 19:13:24,338 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C7pB1vopZlD/
+2025-08-24 19:13:24,339 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DE28VovJTi0/
+2025-08-24 19:13:24,340 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DNjHqYzpODg/
+2025-08-24 19:13:24,341 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C9JFvBLpKqd/
+2025-08-24 19:13:24,342 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DCPvuAWJ_pj/
+2025-08-24 19:13:24,342 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DFN4OQDJTdN/
+2025-08-24 19:13:24,344 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DM-gEUdp-kz/
+2025-08-24 19:13:24,345 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DNobDbCNGrb/
+2025-08-24 19:13:24,347 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C9r-wE9JQRv/
+2025-08-24 19:13:24,348 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/C71zvJIJQwj/
+2025-08-24 19:13:24,349 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/C_tCFQep9n4/
+2025-08-24 19:13:24,350 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DLTQDxrp9Gd/
+2025-08-24 19:13:24,352 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DBTz2KMJEjo/
+2025-08-24 19:13:24,352 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DABaO4tJ6ky/
+2025-08-24 19:13:24,355 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DJUdAU-ppaA/
+2025-08-24 19:13:24,357 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DHcPS3mp8Mx/
+2025-08-24 19:13:24,358 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DGZm43HOcKs/
+2025-08-24 19:13:24,359 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/C8M67vPJywY/
+2025-08-24 19:13:24,359 - INFO - Opening source: https://www.instagram.com/sherrihill/tagged/
+2025-08-24 19:13:24,364 - ERROR - Fatal error:
+Traceback (most recent call last):
+  File "C:\Users\YourStory\PycharmProjects\DTLA_2\sample.py", line 456, in main
+    driver.get(src)
+  File "C:\Users\YourStory\PycharmProjects\DTLA_2\.venv\lib\site-packages\selenium\webdriver\remote\webdriver.py", line 483, in get
+    self.execute(Command.GET, {"url": url})
+  File "C:\Users\YourStory\PycharmProjects\DTLA_2\.venv\lib\site-packages\selenium\webdriver\remote\webdriver.py", line 458, in execute
+    self.error_handler.check_response(response)
+  File "C:\Users\YourStory\PycharmProjects\DTLA_2\.venv\lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.InvalidSessionIdException: Message: Tried to run command without establishing a connection; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+
+
+2025-08-24 19:31:28,189 - INFO - ====== WebDriver manager ======
+2025-08-24 19:34:15,747 - INFO - ====== WebDriver manager ======
+2025-08-24 19:34:17,520 - INFO - Get LATEST geckodriver version for 142.0 firefox
+2025-08-24 19:34:17,946 - INFO - Get LATEST geckodriver version for 142.0 firefox
+2025-08-24 19:34:18,081 - INFO - Driver [C:\Users\YourStory\.wdm\drivers\geckodriver\win64\v0.36.0\geckodriver.exe] found in cache
+2025-08-24 19:37:16,395 - INFO - Opening source: https://www.instagram.com/sherrihill/
+2025-08-24 19:37:41,239 - INFO - Collected: @breezebridal | https://www.instagram.com/sherrihill/p/DNjHqYzpODg/ | E=1.0
+2025-08-24 19:37:56,138 - INFO - Collected: @#LBD | https://www.instagram.com/sherrihill/p/DNVxLhxuTsI/ | E=3.0
+2025-08-24 19:38:14,638 - INFO - Collected: @#Fall | https://www.instagram.com/sherrihill/p/DNuHMCbWPIm/ | E=0.0
+2025-08-24 19:38:14,710 - WARNING - Plot failed: No module named 'matplotlib'
+2025-08-24 20:45:41,688 - INFO - ====== WebDriver manager ======
+2025-08-24 20:45:43,712 - INFO - Get LATEST geckodriver version for 142.0 firefox
+2025-08-24 20:45:44,160 - INFO - Get LATEST geckodriver version for 142.0 firefox
+2025-08-24 20:45:44,289 - INFO - Driver [C:\Users\YourStory\.wdm\drivers\geckodriver\win64\v0.36.0\geckodriver.exe] found in cache
+2025-08-24 20:48:56,909 - INFO - Opening source: https://www.instagram.com/sherrihill/
+2025-08-24 20:49:10,383 - INFO - No influencer username found for https://www.instagram.com/sherrihill/p/DNDseAGuf41/, skipping.
+2025-08-24 20:49:14,528 - INFO - No influencer username found for https://www.instagram.com/sherrihill/reel/DNIp_heuHAa/, skipping.
+2025-08-24 20:49:18,131 - INFO - No influencer username found for https://www.instagram.com/sherrihill/p/DNdjHaVRUlF/, skipping.
+2025-08-24 20:49:22,117 - INFO - No influencer username found for https://www.instagram.com/sherrihill/p/DNY4B4FpXXS/, skipping.
+2025-08-24 20:49:26,430 - INFO - No influencer username found for https://www.instagram.com/sherrihill/p/DNMAi8Qp0ad/, skipping.
+2025-08-24 20:49:31,417 - INFO - No influencer username found for https://www.instagram.com/sherrihill/p/DNobDbCNGrb/, skipping.
+2025-08-24 20:49:35,192 - INFO - No influencer username found for https://www.instagram.com/sherrihill/reel/DNrFXgIUhWc/, skipping.
+2025-08-24 20:49:40,013 - INFO - No influencer username found for https://www.instagram.com/sherrihill/reel/DNQi9I-OxFy/, skipping.
+2025-08-24 20:49:46,234 - INFO - No influencer username found for https://www.instagram.com/sherrihill/p/DNuHMCbWPIm/, skipping.
+2025-08-24 20:49:51,228 - INFO - No influencer username found for https://www.instagram.com/sherrihill/p/DNVxLhxuTsI/, skipping.
+2025-08-24 20:49:51,228 - INFO - Opening source: https://www.instagram.com/sherrihill/tagged/
+2025-08-24 20:50:05,370 - INFO - No influencer username found for https://www.instagram.com/faulkenberyslouisiana/reel/DNvgv0jwDcU/, skipping.
+2025-08-24 20:50:10,745 - INFO - No influencer username found for https://www.instagram.com/shopfoxylady/p/DNvaL_-vGG2/, skipping.
+2025-08-24 20:50:24,438 - INFO - No influencer username found for https://www.instagram.com/enspire_couture/p/DNvY1u0Whg5/, skipping.
+2025-08-24 20:50:24,440 - WARNING - Skipping broken/private: https://www.instagram.com/afinermomentspokane/p/DNvgY3O4jnR/
+2025-08-24 20:50:24,442 - WARNING - Skipping broken/private: https://www.instagram.com/viperapparelprom/p/DNvdAGJXMXy/
+2025-08-24 20:50:24,444 - WARNING - Skipping broken/private: https://www.instagram.com/peaches_boutique/p/DNvfSja4jjV/
+2025-08-24 20:50:24,446 - WARNING - Skipping broken/private: https://www.instagram.com/gracie_k17/p/DNvbdHt2is8/
+2025-08-24 20:50:24,450 - WARNING - Skipping broken/private: https://www.instagram.com/girligirl_boutique/reel/DNvbBxFWm9T/
+2025-08-24 20:50:24,452 - WARNING - Skipping broken/private: https://www.instagram.com/elegantevenings/reel/DNvYBEtWuqo/
+2025-08-24 20:50:24,453 - WARNING - Skipping broken/private: https://www.instagram.com/ariana_bella16/p/DNvXpCg3EWC/
+2025-08-24 20:50:24,454 - INFO - Opening source: https://www.instagram.com/explore/tags/sherrihill/
+2025-08-24 20:50:24,461 - ERROR - Fatal error:
+Traceback (most recent call last):
+  File "C:\Users\YourStory\PycharmProjects\DTLA_2\sample.py", line 440, in main
+    driver.get(src)
+  File "C:\Users\YourStory\PycharmProjects\DTLA_2\.venv\lib\site-packages\selenium\webdriver\remote\webdriver.py", line 483, in get
+    self.execute(Command.GET, {"url": url})
+  File "C:\Users\YourStory\PycharmProjects\DTLA_2\.venv\lib\site-packages\selenium\webdriver\remote\webdriver.py", line 458, in execute
+    self.error_handler.check_response(response)
+  File "C:\Users\YourStory\PycharmProjects\DTLA_2\.venv\lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.InvalidSessionIdException: Message: Tried to run command without establishing a connection; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+
+
+2025-08-24 23:46:23,261 - INFO - ====== WebDriver manager ======
+2025-08-24 23:46:26,473 - INFO - Get LATEST geckodriver version for 142.0 firefox
+2025-08-24 23:46:26,932 - INFO - Get LATEST geckodriver version for 142.0 firefox
+2025-08-24 23:46:27,077 - INFO - Driver [C:\Users\YourStory\.wdm\drivers\geckodriver\win64\v0.36.0\geckodriver.exe] found in cache
+2025-08-24 23:53:02,611 - INFO - Opening source: https://www.instagram.com/sherrihill/
+2025-08-24 23:53:18,853 - ERROR - Error on https://www.instagram.com/sherrihill/p/DNjHqYzpODg/: cannot unpack non-iterable bool object
+2025-08-24 23:53:24,004 - ERROR - Error on https://www.instagram.com/sherrihill/p/DNDseAGuf41/: cannot unpack non-iterable bool object
+2025-08-24 23:53:30,972 - ERROR - Error on https://www.instagram.com/sherrihill/p/DNVxLhxuTsI/: cannot unpack non-iterable bool object
+2025-08-24 23:53:36,094 - ERROR - Error on https://www.instagram.com/sherrihill/p/DNobDbCNGrb/: cannot unpack non-iterable bool object
+2025-08-24 23:53:42,663 - ERROR - Error on https://www.instagram.com/sherrihill/p/DNY4B4FpXXS/: cannot unpack non-iterable bool object
+2025-08-24 23:53:48,523 - ERROR - Error on https://www.instagram.com/sherrihill/reel/DNrFXgIUhWc/: cannot unpack non-iterable bool object
+2025-08-24 23:53:56,973 - ERROR - Error on https://www.instagram.com/sherrihill/reel/DNQi9I-OxFy/: cannot unpack non-iterable bool object
+2025-08-24 23:54:02,936 - ERROR - Error on https://www.instagram.com/sherrihill/p/DNMAi8Qp0ad/: cannot unpack non-iterable bool object
+2025-08-24 23:54:07,337 - ERROR - Error on https://www.instagram.com/sherrihill/p/DNdjHaVRUlF/: cannot unpack non-iterable bool object
+2025-08-24 23:54:13,865 - ERROR - Error on https://www.instagram.com/sherrihill/p/DNuHMCbWPIm/: cannot unpack non-iterable bool object
+2025-08-24 23:54:13,865 - INFO - Opening source: https://www.instagram.com/sherrihill/tagged/
+2025-08-24 23:54:28,783 - INFO - No influencer username found for https://www.instagram.com/middletonselegantlyelevated/reel/DNvosxuWiBQ/, skipping.
+2025-08-24 23:54:33,376 - INFO - No influencer username found for https://www.instagram.com/missmdteenusa/p/DNvzY0p3sMN/, skipping.
+2025-08-24 23:54:40,111 - INFO - No influencer username found for https://www.instagram.com/lifeisanaffair/reel/DNvxQFj3Cdy/, skipping.
+2025-08-24 23:54:43,570 - INFO - No influencer username found for https://www.instagram.com/peaches_boutique/reel/DNuhiPZ4oK3/, skipping.
+2025-08-24 23:54:43,572 - WARNING - Skipping broken/private: https://www.instagram.com/glitzandglamour_prom/reel/DNvxlkcWFeM/
+2025-08-24 23:54:43,576 - WARNING - Skipping broken/private: https://www.instagram.com/lifeisanaffair/p/DNtBrA5XgnB/
+2025-08-24 23:54:43,580 - WARNING - Skipping broken/private: https://www.instagram.com/blacktiewhitesatin/reel/DNvseMD3IrD/
+2025-08-24 23:54:43,582 - WARNING - Skipping broken/private: https://www.instagram.com/dressingdreams/reel/DNvolHrXI3q/
+2025-08-24 23:54:43,586 - WARNING - Skipping broken/private: https://www.instagram.com/queenschoice/p/DNvqmjJwHM3/
+2025-08-24 23:54:43,591 - WARNING - Skipping broken/private: https://www.instagram.com/missamericasteenky/p/DNvyyByWmLF/
+2025-08-24 23:54:43,591 - INFO - Opening source: https://www.instagram.com/explore/tags/sherrihill/
+2025-08-24 23:54:43,699 - ERROR - Fatal error:
+Traceback (most recent call last):
+  File "C:\Users\YourStory\PycharmProjects\DTLA_2\sample.py", line 484, in main
+    driver.get(src)
+  File "C:\Users\YourStory\PycharmProjects\DTLA_2\.venv\lib\site-packages\selenium\webdriver\remote\webdriver.py", line 483, in get
+    self.execute(Command.GET, {"url": url})
+  File "C:\Users\YourStory\PycharmProjects\DTLA_2\.venv\lib\site-packages\selenium\webdriver\remote\webdriver.py", line 458, in execute
+    self.error_handler.check_response(response)
+  File "C:\Users\YourStory\PycharmProjects\DTLA_2\.venv\lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.InvalidSessionIdException: Message: Tried to run command without establishing a connection; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+
+
+2025-08-24 23:57:41,427 - INFO - ====== WebDriver manager ======
+2025-08-24 23:57:43,106 - INFO - Get LATEST geckodriver version for 142.0 firefox
+2025-08-24 23:57:43,522 - INFO - Get LATEST geckodriver version for 142.0 firefox
+2025-08-24 23:57:43,662 - INFO - Driver [C:\Users\YourStory\.wdm\drivers\geckodriver\win64\v0.36.0\geckodriver.exe] found in cache
+2025-08-25 00:01:26,256 - INFO - Opening source: https://www.instagram.com/sherrihill/
+2025-08-25 00:01:46,815 - INFO - Collected: @breezebridal | https://www.instagram.com/sherrihill/p/DNjHqYzpODg/ | E=1.0
+2025-08-25 00:02:04,614 - INFO - Collected: @#Fall | https://www.instagram.com/sherrihill/p/DNuHMCbWPIm/ | E=0.0
+2025-08-25 00:02:17,928 - INFO - Collected: @oeevening | https://www.instagram.com/sherrihill/p/DNY4B4FpXXS/ | E=1.0
+2025-08-25 00:02:18,021 - WARNING - Plot failed: No module named 'matplotlib'
+2025-08-25 07:06:01,051 - INFO - ====== WebDriver manager ======
+2025-08-25 07:06:03,265 - INFO - Get LATEST geckodriver version for 142.0 firefox
+2025-08-25 07:06:03,750 - INFO - Get LATEST geckodriver version for 142.0 firefox
+2025-08-25 07:06:03,896 - INFO - Get LATEST geckodriver version for 142.0 firefox
+2025-08-25 07:06:04,024 - INFO - Getting latest mozilla release info for v0.36.0
+2025-08-25 07:06:04,403 - INFO - About to download new driver from https://github.com/mozilla/geckodriver/releases/download/v0.36.0/geckodriver-v0.36.0-win64.zip
+2025-08-25 07:06:04,899 - INFO - Driver downloading response is 200
+2025-08-25 07:06:05,429 - INFO - Get LATEST geckodriver version for 142.0 firefox
+2025-08-25 07:06:05,647 - INFO - Driver has been saved in cache [C:\Users\YourStory\.wdm\drivers\geckodriver\win64\v0.36.0]
+2025-08-25 07:08:47,852 - INFO - Opening source: https://www.instagram.com/sherrihill/
+2025-08-25 07:09:03,865 - INFO - No influencer username found for https://www.instagram.com/sherrihill/p/DNuHMCbWPIm/, skipping.
+2025-08-25 07:09:12,576 - INFO - No influencer username found for https://www.instagram.com/sherrihill/p/DNMAi8Qp0ad/, skipping.
+2025-08-25 07:09:18,225 - INFO - No influencer username found for https://www.instagram.com/sherrihill/p/DNVxLhxuTsI/, skipping.
+2025-08-25 07:09:24,411 - INFO - No influencer username found for https://www.instagram.com/sherrihill/p/DNY4B4FpXXS/, skipping.
+2025-08-25 07:09:29,659 - INFO - No influencer username found for https://www.instagram.com/sherrihill/p/DNobDbCNGrb/, skipping.
+2025-08-25 07:09:38,842 - INFO - No influencer username found for https://www.instagram.com/sherrihill/reel/DNIp_heuHAa/, skipping.
+2025-08-25 07:09:45,526 - INFO - No influencer username found for https://www.instagram.com/sherrihill/p/DNjHqYzpODg/, skipping.
+2025-08-25 07:09:57,944 - INFO - No influencer username found for https://www.instagram.com/sherrihill/reel/DNQi9I-OxFy/, skipping.
+2025-08-25 07:10:08,072 - INFO - No influencer username found for https://www.instagram.com/sherrihill/reel/DNrFXgIUhWc/, skipping.
+2025-08-25 07:10:13,125 - INFO - No influencer username found for https://www.instagram.com/sherrihill/p/DNdjHaVRUlF/, skipping.
+2025-08-25 07:10:13,125 - INFO - Opening source: https://www.instagram.com/sherrihill/tagged/
+2025-08-25 07:10:27,115 - INFO - No influencer username found for https://www.instagram.com/ofseventycouture/p/DNwakyywvyK/, skipping.
+2025-08-25 07:10:35,166 - INFO - No influencer username found for https://www.instagram.com/blacktiewhitesatin/reel/DNwWxPCwte1/, skipping.
+2025-08-25 07:10:40,933 - INFO - No influencer username found for https://www.instagram.com/ofseventycouture/p/DNwZb3Q5OJJ/, skipping.
+2025-08-25 07:10:51,921 - INFO - No influencer username found for https://www.instagram.com/kennedytibbetts/p/DNwaO8QZJ2k/, skipping.
+2025-08-25 07:10:57,627 - INFO - No influencer username found for https://www.instagram.com/makenciecline/p/DNwjAo-WHIf/, skipping.
+2025-08-25 07:11:05,465 - INFO - No influencer username found for https://www.instagram.com/ofseventycouture/reel/DNwmowN4qIK/, skipping.
+2025-08-25 07:11:11,464 - INFO - No influencer username found for https://www.instagram.com/adilynnsformals/reel/DNwWNVou5i9/, skipping.
+2025-08-25 07:11:18,896 - INFO - No influencer username found for https://www.instagram.com/bellaboutiqueknoxville/p/DNwWHXgWqrX/, skipping.
+2025-08-25 07:11:24,094 - INFO - No influencer username found for https://www.instagram.com/misstnvol/p/DNwhsUhWJjv/, skipping.
+2025-08-25 07:11:29,020 - INFO - No influencer username found for https://www.instagram.com/justblye/p/DNwY3UXWk6q/, skipping.
+2025-08-25 07:12:52,985 - INFO - ====== WebDriver manager ======
+2025-08-25 07:12:54,928 - INFO - Get LATEST geckodriver version for 142.0 firefox
+2025-08-25 07:12:55,321 - INFO - Get LATEST geckodriver version for 142.0 firefox
+2025-08-25 07:12:55,459 - INFO - Driver [C:\Users\YourStory\.wdm\drivers\geckodriver\win64\v0.36.0\geckodriver.exe] found in cache
+2025-08-25 07:20:57,817 - INFO - ====== WebDriver manager ======
+2025-08-25 07:20:59,550 - INFO - Get LATEST geckodriver version for 142.0 firefox
+2025-08-25 07:20:59,943 - INFO - Get LATEST geckodriver version for 142.0 firefox
+2025-08-25 07:21:00,088 - INFO - Driver [C:\Users\YourStory\.wdm\drivers\geckodriver\win64\v0.36.0\geckodriver.exe] found in cache
+2025-08-25 07:34:06,294 - INFO - Opening source: https://www.instagram.com/sherrihill/
+2025-08-25 07:34:22,259 - INFO - No influencer username found for https://www.instagram.com/sherrihill/p/DNMAi8Qp0ad/, skipping.
+2025-08-25 07:34:34,242 - INFO - No influencer username found for https://www.instagram.com/sherrihill/reel/DNQi9I-OxFy/, skipping.
+2025-08-25 07:34:43,961 - INFO - No influencer username found for https://www.instagram.com/sherrihill/p/DNVxLhxuTsI/, skipping.
+2025-08-25 07:34:49,778 - INFO - No influencer username found for https://www.instagram.com/sherrihill/p/DNjHqYzpODg/, skipping.
+2025-08-25 07:34:58,673 - INFO - No influencer username found for https://www.instagram.com/sherrihill/p/DNDseAGuf41/, skipping.
+2025-08-25 07:35:04,675 - INFO - No influencer username found for https://www.instagram.com/sherrihill/reel/DNrFXgIUhWc/, skipping.
+2025-08-25 07:35:14,137 - INFO - No influencer username found for https://www.instagram.com/sherrihill/p/DNuHMCbWPIm/, skipping.
+2025-08-25 07:35:18,591 - INFO - No influencer username found for https://www.instagram.com/sherrihill/p/DNY4B4FpXXS/, skipping.
+2025-08-25 07:35:25,486 - INFO - No influencer username found for https://www.instagram.com/sherrihill/reel/DNg44bdJmuB/, skipping.
+2025-08-25 07:35:37,206 - INFO - No influencer username found for https://www.instagram.com/sherrihill/reel/DNIp_heuHAa/, skipping.
+2025-08-25 07:35:37,206 - INFO - Opening source: https://www.instagram.com/sherrihill/tagged/
+2025-08-25 07:35:54,312 - INFO - No influencer username found for https://www.instagram.com/ofseventycouture/p/DNwpxcOYqnJ/, skipping.
+2025-08-25 07:35:54,314 - WARNING - Skipping broken/private: https://www.instagram.com/justblye/p/DNwY3UXWk6q/
+2025-08-25 07:35:54,316 - WARNING - Skipping broken/private: https://www.instagram.com/ofseventycouture/p/DNwphZ94qo1/
+2025-08-25 07:35:54,318 - WARNING - Skipping broken/private: https://www.instagram.com/blacktiewhitesatin/reel/DNwWxPCwte1/
+2025-08-25 07:35:54,320 - WARNING - Skipping broken/private: https://www.instagram.com/ofseventycouture/p/DNwZb3Q5OJJ/
+2025-08-25 07:35:54,321 - WARNING - Skipping broken/private: https://www.instagram.com/adilynnsformals/reel/DNwWNVou5i9/
+2025-08-25 07:35:54,323 - WARNING - Skipping broken/private: https://www.instagram.com/misstnvol/p/DNwhsUhWJjv/
+2025-08-25 07:35:54,325 - WARNING - Skipping broken/private: https://www.instagram.com/kennedytibbetts/p/DNwaO8QZJ2k/
+2025-08-25 07:35:54,327 - WARNING - Skipping broken/private: https://www.instagram.com/ofseventycouture/p/DNwakyywvyK/
+2025-08-25 07:35:54,330 - WARNING - Skipping broken/private: https://www.instagram.com/ofseventycouture/reel/DNwmowN4qIK/
+2025-08-25 07:42:42,431 - INFO - ====== WebDriver manager ======
+2025-08-25 07:42:44,589 - INFO - Get LATEST geckodriver version for 142.0 firefox
+2025-08-25 07:42:45,077 - INFO - Get LATEST geckodriver version for 142.0 firefox
+2025-08-25 07:42:45,214 - INFO - Driver [C:\Users\YourStory\.wdm\drivers\geckodriver\win64\v0.36.0\geckodriver.exe] found in cache
+2025-08-25 07:44:35,754 - INFO - Opening source: https://www.instagram.com/sherrihill/
+2025-08-25 07:45:16,188 - INFO - Collected: @#Spring | https://www.instagram.com/sherrihill/p/DKkeLQNJqhJ/ | E=1.0
+2025-08-25 07:45:34,310 - INFO - Collected: @#Fall | https://www.instagram.com/sherrihill/p/DLNsnH5J_uI/ | E=0.0
+2025-08-25 07:45:58,426 - INFO - Collected: @#Spring | https://www.instagram.com/sherrihill/p/DK70TAbJV-L/ | E=0.0
+2025-08-25 07:46:18,107 - INFO - Collected: @#Spring | https://www.instagram.com/sherrihill/p/DK-G1nlJo-E/ | E=0.0
+2025-08-25 07:46:35,394 - INFO - Collected: @Original audio | https://www.instagram.com/sherrihill/reel/DLIO-4cOK_q/ | E=4.0
+2025-08-25 07:46:35,464 - WARNING - Plot failed: No module named 'matplotlib'
+2025-08-25 07:51:27,547 - INFO - ====== WebDriver manager ======
+2025-08-25 07:51:29,501 - INFO - Get LATEST geckodriver version for 142.0 firefox
+2025-08-25 07:51:29,925 - INFO - Get LATEST geckodriver version for 142.0 firefox
+2025-08-25 07:51:30,053 - INFO - Driver [C:\Users\YourStory\.wdm\drivers\geckodriver\win64\v0.36.0\geckodriver.exe] found in cache
+2025-08-25 07:57:38,922 - INFO - Opening source: https://www.instagram.com/sherrihill/
+2025-08-25 07:58:27,788 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DNY4B4FpXXS/
+2025-08-25 07:58:49,687 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DK70TAbJV-L/
+2025-08-25 07:58:56,058 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None)': /session/08f0471f-de3b-417d-84ee-765ed33b3a37
+2025-08-25 08:04:25,469 - INFO - ====== WebDriver manager ======
+2025-08-25 08:04:27,179 - INFO - Get LATEST geckodriver version for 142.0 firefox
+2025-08-25 08:04:27,596 - INFO - Get LATEST geckodriver version for 142.0 firefox
+2025-08-25 08:04:27,732 - INFO - Driver [C:\Users\YourStory\.wdm\drivers\geckodriver\win64\v0.36.0\geckodriver.exe] found in cache
+2025-08-25 08:12:55,821 - INFO - Opening source: https://www.instagram.com/sherrihill/
+2025-08-25 08:13:30,730 - INFO - Collected: @Original audio | https://www.instagram.com/sherrihill/reel/DMNnasgOtmR/ | E=8.0
+2025-08-25 08:13:45,359 - INFO - Collected: @Gia Sky•Travel Anywhere (Portuguese) (Reels Sound - Listicle) | https://www.instagram.com/sherrihill/reel/DNIp_heuHAa/ | E=1.0
+2025-08-25 08:14:00,774 - INFO - Collected: @Man DeLorean•Cute | https://www.instagram.com/sherrihill/reel/DMxpYEvOaa3/ | E=1.0
+2025-08-25 08:14:00,791 - WARNING - Plot failed: No module named 'matplotlib'
+2025-08-25 08:32:09,568 - INFO - ====== WebDriver manager ======
+2025-08-25 08:32:11,672 - INFO - Get LATEST geckodriver version for 142.0 firefox
+2025-08-25 08:32:12,099 - INFO - Get LATEST geckodriver version for 142.0 firefox
+2025-08-25 08:32:12,247 - INFO - Driver [C:\Users\YourStory\.wdm\drivers\geckodriver\win64\v0.36.0\geckodriver.exe] found in cache
+2025-08-25 08:35:44,720 - INFO - Opening source: https://www.instagram.com/sherrihill/
+2025-08-25 08:36:19,831 - INFO - No influencer username found for https://www.instagram.com/sherrihill/reel/DNIp_heuHAa/, skipping.
+2025-08-25 08:36:27,095 - INFO - No influencer username found for https://www.instagram.com/sherrihill/reel/DLihU-KJzf7/, skipping.
+2025-08-25 08:36:38,007 - INFO - No influencer username found for https://www.instagram.com/sherrihill/p/DMF2tKJOMYY/, skipping.
+2025-08-25 08:36:49,499 - INFO - No influencer username found for https://www.instagram.com/sherrihill/reel/DKnd8uAp3wN/, skipping.
+2025-08-25 08:43:32,915 - INFO - ====== WebDriver manager ======
+2025-08-25 08:43:34,920 - INFO - Get LATEST geckodriver version for 142.0 firefox
+2025-08-25 08:43:35,115 - INFO - Get LATEST geckodriver version for 142.0 firefox
+2025-08-25 08:43:35,248 - INFO - Driver [C:\Users\YourStory\.wdm\drivers\geckodriver\win64\v0.36.0\geckodriver.exe] found in cache
+2025-08-25 08:46:50,172 - INFO - Opening source: https://www.instagram.com/sherrihill/
+2025-08-25 08:47:22,048 - INFO - No influencer username found for https://www.instagram.com/sherrihill/p/DNDseAGuf41/, skipping.
+2025-08-25 08:47:30,560 - INFO - No influencer username found for https://www.instagram.com/sherrihill/p/DNY4B4FpXXS/, skipping.
+2025-08-25 08:47:42,597 - INFO - No influencer username found for https://www.instagram.com/sherrihill/p/DLQjgvkJIfJ/, skipping.
+2025-08-25 08:47:49,260 - INFO - No influencer username found for https://www.instagram.com/sherrihill/p/DLxurl-JUx_/, skipping.
+2025-08-25 08:47:58,498 - INFO - No influencer username found for https://www.instagram.com/sherrihill/p/DL0s_djJqiR/, skipping.
+2025-08-25 08:48:06,719 - INFO - No influencer username found for https://www.instagram.com/sherrihill/p/DLIGv1gM29O/, skipping.
+2025-08-25 08:48:12,156 - INFO - No influencer username found for https://www.instagram.com/sherrihill/p/DKxPX6CJ0LI/, skipping.
+2025-08-25 08:48:20,833 - INFO - No influencer username found for https://www.instagram.com/sherrihill/p/DNMAi8Qp0ad/, skipping.
+2025-08-25 08:48:27,169 - INFO - No influencer username found for https://www.instagram.com/sherrihill/p/DK70TAbJV-L/, skipping.
+2025-08-25 08:48:36,457 - INFO - No influencer username found for https://www.instagram.com/sherrihill/p/DLdt7M7pRoA/, skipping.
+2025-08-25 08:48:47,102 - INFO - No influencer username found for https://www.instagram.com/sherrihill/reel/DMIsc29xRE_/, skipping.
+2025-08-25 08:48:54,123 - INFO - No influencer username found for https://www.instagram.com/sherrihill/p/DMiL1hUOfnB/, skipping.
+2025-08-25 08:49:04,721 - INFO - No influencer username found for https://www.instagram.com/sherrihill/p/DMF2tKJOMYY/, skipping.
+2025-08-25 08:49:18,888 - INFO - No influencer username found for https://www.instagram.com/sherrihill/p/DMtK90Qp7vQ/, skipping.
+2025-08-25 08:49:26,645 - INFO - No influencer username found for https://www.instagram.com/sherrihill/p/DL8knV0pCEY/, skipping.
+2025-08-25 08:49:34,040 - INFO - No influencer username found for https://www.instagram.com/sherrihill/reel/DNIp_heuHAa/, skipping.
+2025-08-25 08:49:34,044 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DKdEEPJpEp9/
+2025-08-25 08:49:34,047 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DL6EPR-sdmH/
+2025-08-25 08:49:34,051 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DLbl-vOMWad/
+2025-08-25 08:49:34,055 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DMYDFa6xixH/
+2025-08-25 08:49:34,059 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DMfnflnunal/
+2025-08-25 08:49:34,062 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DKkeLQNJqhJ/
+2025-08-25 08:49:34,065 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DLIO-4cOK_q/
+2025-08-25 08:49:34,069 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DL-reO9pZq5/
+2025-08-25 08:49:34,072 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DKiMTqusJe0/
+2025-08-25 08:49:34,075 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DNVxLhxuTsI/
+2025-08-25 08:49:34,078 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DK0MI8rJkKI/
+2025-08-25 08:49:34,081 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DLsj85ip3qM/
+2025-08-25 08:49:34,084 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DLgghbiOh5g/
+2025-08-25 08:49:34,088 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DL3RkBlp_M5/
+2025-08-25 08:49:34,091 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DLVzWvbJCwM/
+2025-08-25 08:49:34,094 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DMEdmNHJt7g/
+2025-08-25 08:49:34,097 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DLK_e9Bpk81/
+2025-08-25 08:49:34,100 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DMlVACYJYWL/
+2025-08-25 08:49:34,104 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DNuHMCbWPIm/
+2025-08-25 08:49:34,106 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DLA3l5fpnRX/
+2025-08-25 08:49:34,110 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DK208qhJGZF/
+2025-08-25 08:49:34,112 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DK5eiqgpu2u/
+2025-08-25 08:49:34,116 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DK-G1nlJo-E/
+2025-08-25 08:49:34,118 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DNg44bdJmuB/
+2025-08-25 08:49:34,120 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DLGaWGIMQv8/
+2025-08-25 08:49:34,123 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DLTQDxrp9Gd/
+2025-08-25 08:49:34,126 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DM0EkC1O6Eq/
+2025-08-25 08:49:34,129 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DKnd8uAp3wN/
+2025-08-25 08:49:34,132 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DMqcxhdp0Rs/
+2025-08-25 08:49:34,135 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DMxpYEvOaa3/
+2025-08-25 08:49:34,138 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/reel/DMVYXt0uXv9/
+2025-08-25 08:49:34,142 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DLqUXqjJ6el/
+2025-08-25 08:49:34,145 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DNjHqYzpODg/
+2025-08-25 08:49:34,149 - WARNING - Skipping broken/private: https://www.instagram.com/sherrihill/p/DMQ4MosJ-OK/
+2025-08-25 08:49:34,150 - INFO - Opening source: https://www.instagram.com/sherrihill/tagged/
+2025-08-25 08:49:34,238 - ERROR - Fatal error:
+Traceback (most recent call last):
+  File "C:\Users\YourStory\PycharmProjects\DTLA_2\sample.py", line 454, in main
+    driver.get(src)
+  File "C:\Users\YourStory\PycharmProjects\DTLA_2\.venv\lib\site-packages\selenium\webdriver\remote\webdriver.py", line 483, in get
+    self.execute(Command.GET, {"url": url})
+  File "C:\Users\YourStory\PycharmProjects\DTLA_2\.venv\lib\site-packages\selenium\webdriver\remote\webdriver.py", line 458, in execute
+    self.error_handler.check_response(response)
+  File "C:\Users\YourStory\PycharmProjects\DTLA_2\.venv\lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.InvalidSessionIdException: Message: Tried to run command without establishing a connection; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+
+
+2025-08-25 09:17:39,791 - INFO - ====== WebDriver manager ======
+2025-08-25 09:17:41,779 - INFO - Get LATEST geckodriver version for 142.0 firefox
+2025-08-25 09:17:42,188 - INFO - Get LATEST geckodriver version for 142.0 firefox
+2025-08-25 09:17:42,315 - INFO - Driver [C:\Users\YourStory\.wdm\drivers\geckodriver\win64\v0.36.0\geckodriver.exe] found in cache
+2025-08-25 09:25:45,290 - INFO - Opening source: https://www.instagram.com/sherrihill/
+2025-08-25 09:26:17,970 - INFO - No influencer username found for https://www.instagram.com/sherrihill/reel/DLihU-KJzf7/, skipping.
+2025-08-25 09:26:25,026 - INFO - No influencer username found for https://www.instagram.com/sherrihill/p/DL8knV0pCEY/, skipping.
+2025-08-25 09:26:33,058 - INFO - No influencer username found for https://www.instagram.com/sherrihill/p/DLgghbiOh5g/, skipping.
+2025-08-25 09:26:39,563 - INFO - No influencer username found for https://www.instagram.com/sherrihill/reel/DMfnflnunal/, skipping.
+2025-08-25 09:26:49,871 - INFO - No influencer username found for https://www.instagram.com/sherrihill/p/DM5ZPdhu6B5/, skipping.
+2025-08-25 09:26:55,987 - INFO - No influencer username found for https://www.instagram.com/sherrihill/p/DK-G1nlJo-E/, skipping.
+2025-08-25 09:27:05,312 - INFO - No influencer username found for https://www.instagram.com/sherrihill/p/DLdt7M7pRoA/, skipping.
+2025-08-25 09:27:15,025 - INFO - No influencer username found for https://www.instagram.com/sherrihill/p/DLK_e9Bpk81/, skipping.
+2025-08-25 09:27:21,434 - INFO - No influencer username found for https://www.instagram.com/sherrihill/p/DNobDbCNGrb/, skipping.
+2025-08-25 09:27:27,209 - INFO - No influencer username found for https://www.instagram.com/sherrihill/p/DLDbDXhJGbI/, skipping.
+2025-08-25 09:27:38,229 - INFO - No influencer username found for https://www.instagram.com/sherrihill/p/DMtK90Qp7vQ/, skipping.
+2025-08-25 09:27:44,686 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('<urllib3.connection.HTTPConnection object at 0x0000016EBF308E20>: Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it')': /session/883229dd-a541-4202-adb2-d2c81ee2e6ff
+2025-08-25 09:35:50,182 - INFO - ====== WebDriver manager ======
+2025-08-25 09:35:52,272 - INFO - Get LATEST geckodriver version for 142.0 firefox
+2025-08-25 09:35:52,678 - INFO - Get LATEST geckodriver version for 142.0 firefox
+2025-08-25 09:35:52,813 - INFO - Driver [C:\Users\YourStory\.wdm\drivers\geckodriver\win64\v0.36.0\geckodriver.exe] found in cache
+2025-08-25 09:37:40,234 - INFO - Opening source: https://www.instagram.com/sherrihill/
+2025-08-25 09:38:18,359 - INFO - Collected: @BROCKHAMPTON•SUGAR | https://www.instagram.com/sherrihill/reel/DMEdmNHJt7g/ | E=1.0
+2025-08-25 09:38:34,177 - INFO - Collected: @Original audio | https://www.instagram.com/sherrihill/reel/DLsj85ip3qM/ | E=1.0
+2025-08-25 09:38:50,002 - INFO - Collected: @Original audio | https://www.instagram.com/sherrihill/reel/DKscFXjp4Vw/ | E=1.0
+2025-08-25 09:39:07,226 - INFO - Collected: @#Fall | https://www.instagram.com/sherrihill/p/DMBDidIpZT3/ | E=1.0
+2025-08-25 09:45:41,758 - INFO - ====== WebDriver manager ======
+2025-08-25 09:45:43,474 - INFO - Get LATEST geckodriver version for 142.0 firefox
+2025-08-25 09:45:43,876 - INFO - Get LATEST geckodriver version for 142.0 firefox
+2025-08-25 09:45:44,002 - INFO - Driver [C:\Users\YourStory\.wdm\drivers\geckodriver\win64\v0.36.0\geckodriver.exe] found in cache
+2025-08-25 09:46:28,786 - INFO - Opening source: https://www.instagram.com/sherrihill/
+2025-08-25 09:47:02,675 - INFO - No influencer username found for https://www.instagram.com/sherrihill/p/DNVxLhxuTsI/, skipping.
+2025-08-25 09:47:12,981 - INFO - No influencer username found for https://www.instagram.com/sherrihill/p/DM-gEUdp-kz/, skipping.
+2025-08-25 09:47:22,251 - INFO - No influencer username found for https://www.instagram.com/sherrihill/p/DMiL1hUOfnB/, skipping.
+2025-08-25 09:50:02,169 - INFO - ====== WebDriver manager ======
+2025-08-25 09:50:03,881 - INFO - Get LATEST geckodriver version for 142.0 firefox
+2025-08-25 09:50:04,325 - INFO - Get LATEST geckodriver version for 142.0 firefox
+2025-08-25 09:50:04,469 - INFO - Driver [C:\Users\YourStory\.wdm\drivers\geckodriver\win64\v0.36.0\geckodriver.exe] found in cache
+2025-08-25 09:50:50,638 - INFO - Opening source: https://www.instagram.com/sherrihill/
+2025-08-25 09:51:42,140 - INFO - Collected: @#Fall | https://www.instagram.com/sherrihill/p/DL6EPR-sdmH/ | E=1.0
+2025-08-25 09:51:59,117 - INFO - Collected: @#Spring | https://www.instagram.com/sherrihill/p/DJxVBZvJ5IU/ | E=1.0
+2025-08-25 09:52:20,864 - INFO - Collected: @#Fall | https://www.instagram.com/sherrihill/reel/DL-reO9pZq5/ | E=1.0
+2025-08-25 09:52:37,984 - INFO - Collected: @#Spring | https://www.instagram.com/sherrihill/p/DKaNfvSJys8/ | E=1.0
+2025-08-25 09:52:53,798 - INFO - Collected: @#Fall | https://www.instagram.com/sherrihill/p/DMLelpEJ9H8/ | E=1.0
+2025-08-25 09:53:13,295 - INFO - Collected: @girligirl_boutique | https://www.instagram.com/sherrihill/reel/DMqcxhdp0Rs/ | E=1.0
+2025-08-25 09:53:30,405 - INFO - Collected: @#Spring | https://www.instagram.com/sherrihill/p/DKflC8gpxJi/ | E=0.0
+2025-08-25 09:53:43,123 - INFO - Collected: @#Summer | https://www.instagram.com/sherrihill/p/DJXLjuMpe-q/ | E=37.0
+2025-08-25 09:54:03,355 - INFO - Collected: @#spring | https://www.instagram.com/sherrihill/reel/DIwJC-yxzfu/ | E=2025.0
+2025-08-25 09:54:09,585 - INFO - No influencer username found for https://www.instagram.com/settyapp/reel/DIwZ_UnOpCv/, skipping.
+2025-08-25 09:54:15,164 - INFO - No influencer username found for https://www.instagram.com/sherrihill/reel/DI_zepIpxHz/, skipping.
+2025-08-25 09:54:20,297 - INFO - No influencer username found for https://www.instagram.com/sherrihill/p/DMQ4MosJ-OK/, skipping.
+2025-08-25 09:54:25,559 - INFO - No influencer username found for https://www.instagram.com/sherrihill/p/DMoet8IJYbN/, skipping.
+2025-08-25 09:54:42,724 - INFO - Collected: @#spring | https://www.instagram.com/sherrihill/p/DIt04AoJYgA/ | E=1.0
+2025-08-25 09:55:03,845 - INFO - Collected: @#Spring | https://www.instagram.com/sherrihill/reel/DJHkIq9JBia/ | E=1.0
+2025-08-25 09:55:22,508 - INFO - Collected: @#Spring | https://www.instagram.com/sherrihill/p/DJPnRfEptJB/ | E=1.0
+2025-08-25 09:55:40,778 - INFO - Collected: @#Fall | https://www.instagram.com/sherrihill/p/DLlIF7dpKAF/ | E=1.0
+2025-08-25 09:56:03,751 - INFO - Collected: @#2025 | https://www.instagram.com/sherrihill/p/DKNq-mapnKE/ | E=2.0
+2025-08-25 09:56:21,377 - INFO - Collected: @#spring | https://www.instagram.com/sherrihill/p/DIrvagEpRID/ | E=1.0
+2025-08-25 09:56:40,232 - INFO - Collected: @#Spring | https://www.instagram.com/sherrihill/p/DJcb5I0pTC4/ | E=1.0
+2025-08-25 09:56:57,544 - INFO - Collected: @#Fall | https://www.instagram.com/sherrihill/p/DMtK90Qp7vQ/ | E=1.0
+2025-08-25 09:57:19,243 - INFO - Collected: @#Fall | https://www.instagram.com/sherrihill/p/DL8knV0pCEY/ | E=1.0
+2025-08-25 09:57:36,231 - INFO - Collected: @#spring | https://www.instagram.com/sherrihill/reel/DImz4RRJMMb/ | E=1.0
+2025-08-25 09:57:54,298 - INFO - Collected: @#Fall | https://www.instagram.com/sherrihill/p/DMBDidIpZT3/ | E=1.0
+2025-08-25 09:58:08,917 - INFO - Collected: @#spring | https://www.instagram.com/sherrihill/p/DIkPhFlpgWj/ | E=1.0
+2025-08-25 09:58:28,744 - INFO - Collected: @bellaborboleta | https://www.instagram.com/sherrihill/reel/DMIsc29xRE_/ | E=1.0
+2025-08-25 09:58:45,754 - INFO - Collected: @#spring | https://www.instagram.com/sherrihill/p/DJuI-zwJ5o0/ | E=1.0
+2025-08-25 09:59:02,830 - INFO - Collected: @#Spring | https://www.instagram.com/sherrihill/p/DKF1T-_pGBq/ | E=1.0
+2025-08-25 09:59:24,118 - INFO - Collected: @#Spring | https://www.instagram.com/sherrihill/reel/DJ9rBrxpJ5X/ | E=1.0
+2025-08-25 09:59:41,710 - INFO - Collected: @#Spring | https://www.instagram.com/sherrihill/p/DJh-h_xpHsa/ | E=1.0
+2025-08-25 10:00:03,638 - INFO - Collected: @#2025 | https://www.instagram.com/sherrihill/reel/DJ0JRw0pp-D/ | E=1.0
+2025-08-25 10:00:21,793 - INFO - Collected: @#Fall | https://www.instagram.com/sherrihill/reel/DMNnasgOtmR/ | E=8.0
+2025-08-25 10:00:39,903 - INFO - Collected: @#Spring | https://www.instagram.com/sherrihill/reel/DKSFnN8ReSz/ | E=1.0
+2025-08-25 10:00:55,647 - INFO - Collected: @Richie Swift•Love Me (prod. by d.higgs) | https://www.instagram.com/sherrihill/reel/DNg44bdJmuB/ | E=8.0
+2025-08-25 10:01:14,775 - INFO - Collected: @#Spring | https://www.instagram.com/sherrihill/reel/DJ7SmOvJDSx/ | E=162.0
+2025-08-25 10:01:33,205 - INFO - Collected: @#Spring | https://www.instagram.com/sherrihill/p/DJj5Q3rpQMg/ | E=0.0
+2025-08-25 10:01:53,421 - INFO - Collected: @#Fall | https://www.instagram.com/sherrihill/reel/DLTQDxrp9Gd/ | E=1.0
+2025-08-25 10:02:09,810 - INFO - Collected: @#Spring | https://www.instagram.com/sherrihill/reel/DK0MI8rJkKI/ | E=56857.0
+2025-08-25 10:02:28,261 - INFO - Collected: @#LBD | https://www.instagram.com/sherrihill/p/DNVxLhxuTsI/ | E=0.0
+2025-08-25 10:02:52,252 - INFO - Collected: @#Fall | https://www.instagram.com/sherrihill/reel/DNrFXgIUhWc/ | E=1.0
+2025-08-25 10:03:10,680 - INFO - Collected: @BROCKHAMPTON•SUGAR | https://www.instagram.com/sherrihill/reel/DMEdmNHJt7g/ | E=1.0
+2025-08-25 10:03:32,463 - INFO - Collected: @#2025 | https://www.instagram.com/sherrihill/p/DI4TDSKpdiV/ | E=1.0
+2025-08-25 10:03:53,114 - INFO - Collected: @#nyfw | https://www.instagram.com/sherrihill/reel/DJFDSyAJjPo/ | E=3.0
+2025-08-25 10:04:10,571 - INFO - Collected: @#2025 | https://www.instagram.com/sherrihill/reel/DLA3l5fpnRX/ | E=18.0
+2025-08-25 10:04:29,044 - INFO - Collected: @Giulio Cercato•I Like It, Like It | https://www.instagram.com/sherrihill/reel/DMlVACYJYWL/ | E=1.0
+2025-08-25 10:04:44,984 - INFO - Collected: @#Spring | https://www.instagram.com/sherrihill/p/DKdEEPJpEp9/ | E=1.0
+2025-08-25 10:05:05,753 - INFO - Collected: @#nyfw | https://www.instagram.com/sherrihill/reel/DIzB5TSJNox/ | E=1.0
+2025-08-25 10:05:24,579 - INFO - Collected: @#Fall | https://www.instagram.com/sherrihill/reel/DLsj85ip3qM/ | E=1.0
+2025-08-25 10:05:43,679 - INFO - Collected: @#Fall | https://www.instagram.com/sherrihill/p/DMiL1hUOfnB/ | E=1.0
+2025-08-25 10:06:00,504 - INFO - Collected: @#Spring | https://www.instagram.com/sherrihill/p/DK-G1nlJo-E/ | E=0.0
+2025-08-25 10:06:18,733 - INFO - Collected: @#Fall | https://www.instagram.com/sherrihill/reel/DLbl-vOMWad/ | E=1.0
+2025-08-25 10:06:33,648 - INFO - Collected: @bellaborboleta | https://www.instagram.com/sherrihill/p/DL0s_djJqiR/ | E=1.0
+2025-08-25 10:06:50,250 - INFO - Collected: @Gia Sky•Travel Anywhere (Portuguese) (Reels Sound - Listicle) | https://www.instagram.com/sherrihill/reel/DNIp_heuHAa/ | E=1.0
+2025-08-25 10:07:13,474 - INFO - Collected: @#spring | https://www.instagram.com/sherrihill/p/DJSDYJgpF_E/ | E=81249.0
+2025-08-25 10:07:28,960 - INFO - Collected: @missprissgowns | https://www.instagram.com/sherrihill/reel/DNQi9I-OxFy/ | E=1.0
+2025-08-25 10:07:44,659 - INFO - Collected: @#Fall | https://www.instagram.com/sherrihill/p/DNobDbCNGrb/ | E=0.0
+2025-08-25 10:08:05,104 - INFO - Collected: @#Spring | https://www.instagram.com/sherrihill/reel/DKK99uapsk2/ | E=4.0
+2025-08-25 10:08:21,015 - INFO - Collected: @#Spring | https://www.instagram.com/sherrihill/p/DK70TAbJV-L/ | E=0.0
+2025-08-25 10:08:40,185 - INFO - Collected: @#Spring | https://www.instagram.com/sherrihill/p/DKp12qyJ4O9/ | E=0.0
+2025-08-25 10:09:00,402 - INFO - Collected: @#Spring | https://www.instagram.com/sherrihill/p/DKAgokgplLH/ | E=81249.0
+2025-08-25 10:09:17,508 - INFO - Collected: @#Spring | https://www.instagram.com/sherrihill/p/DJKS3tLJUu9/ | E=1.0
+2025-08-25 10:09:36,110 - INFO - Collected: @#Fall | https://www.instagram.com/sherrihill/p/DLVzWvbJCwM/ | E=1.0
+2025-08-25 10:09:56,857 - INFO - Collected: @#Spring | https://www.instagram.com/sherrihill/reel/DJUdAU-ppaA/ | E=1.0
+2025-08-25 10:10:16,995 - INFO - Collected: @#couture | https://www.instagram.com/sherrihill/reel/DKscFXjp4Vw/ | E=1.0
+2025-08-25 10:10:30,468 - INFO - Collected: @#Fall | https://www.instagram.com/sherrihill/p/DNdjHaVRUlF/ | E=0.0
+2025-08-25 10:10:49,510 - INFO - Collected: @Man DeLorean•Cute | https://www.instagram.com/sherrihill/reel/DMxpYEvOaa3/ | E=1.0
+2025-08-25 10:11:07,841 - INFO - Collected: @Giulio Cercato•I Like It, Like It | https://www.instagram.com/sherrihill/reel/DMfnflnunal/ | E=0.0
+2025-08-25 10:11:22,735 - INFO - Collected: @#Fall | https://www.instagram.com/sherrihill/p/DLNsnH5J_uI/ | E=0.0
+2025-08-25 10:11:44,564 - INFO - Collected: @#Fall | https://www.instagram.com/sherrihill/p/DMYDFa6xixH/ | E=1.0
+2025-08-25 10:11:58,980 - INFO - Collected: @setty | https://www.instagram.com/sherrihill/p/DI14flzpoa2/ | E=1.0
+2025-08-25 10:12:17,485 - INFO - Collected: @#Spring | https://www.instagram.com/sherrihill/p/DLIGv1gM29O/ | E=0.0
+2025-08-25 10:12:34,113 - INFO - Collected: @#spring | https://www.instagram.com/sherrihill/p/DKvDJ9kJM6Z/ | E=1.0
+2025-08-25 10:12:57,670 - INFO - Collected: @#Spring | https://www.instagram.com/sherrihill/p/DKVLTWspKpz/ | E=1.0
+2025-08-25 10:13:14,599 - INFO - Collected: @#Fall | https://www.instagram.com/sherrihill/reel/DMVYXt0uXv9/ | E=1.0
+2025-08-25 10:13:34,070 - INFO - Collected: @#2025 | https://www.instagram.com/sherrihill/reel/DJZz3nLpoKn/ | E=0.0
+2025-08-25 10:13:50,948 - INFO - Collected: @#Fall | https://www.instagram.com/sherrihill/p/DLYVBq7JQhD/ | E=1.0
+2025-08-25 10:14:10,380 - INFO - Collected: @#Fall | https://www.instagram.com/sherrihill/p/DLK_e9Bpk81/ | E=0.0
+2025-08-25 10:14:28,858 - INFO - Collected: @#Fall | https://www.instagram.com/sherrihill/p/DL3RkBlp_M5/ | E=1.0
+2025-08-25 10:14:48,879 - INFO - Collected: @#Fall | https://www.instagram.com/sherrihill/p/DMaigi7O5Pc/ | E=1.0
+2025-08-25 10:15:06,838 - INFO - Collected: @#nyfw | https://www.instagram.com/sherrihill/reel/DKiMTqusJe0/ | E=1.0
+2025-08-25 10:15:25,285 - INFO - Collected: @#Spring | https://www.instagram.com/sherrihill/p/DKxPX6CJ0LI/ | E=0.0
+2025-08-25 10:15:44,276 - INFO - Collected: @#Fall | https://www.instagram.com/sherrihill/p/DNuHMCbWPIm/ | E=0.0
+2025-08-25 10:16:02,888 - INFO - Collected: @#Spring | https://www.instagram.com/sherrihill/p/DJCiZmcpKqX/ | E=1.0
+2025-08-25 10:16:21,075 - INFO - Collected: @#Fall | https://www.instagram.com/sherrihill/p/DMF2tKJOMYY/ | E=1.0
+2025-08-25 10:16:39,001 - INFO - Collected: @oeevening | https://www.instagram.com/sherrihill/p/DIo1wI1pfD6/ | E=1.0
+2025-08-25 10:16:58,037 - INFO - Collected: @breezebridal | https://www.instagram.com/sherrihill/p/DNjHqYzpODg/ | E=1.0
+2025-08-25 10:17:15,636 - INFO - Collected: @#Fall | https://www.instagram.com/sherrihill/p/DLxurl-JUx_/ | E=1.0
+2025-08-25 10:17:36,632 - INFO - Collected: @#Fall | https://www.instagram.com/sherrihill/reel/DLIO-4cOK_q/ | E=4.0
+2025-08-25 10:17:54,766 - INFO - Collected: @#Spring | https://www.instagram.com/sherrihill/reel/DLGaWGIMQv8/ | E=0.0
+2025-08-25 10:18:16,221 - INFO - Collected: @#Spring | https://www.instagram.com/sherrihill/reel/DK5eiqgpu2u/ | E=162.0
+2025-08-25 10:18:35,758 - INFO - Collected: @#Fall | https://www.instagram.com/sherrihill/p/DLnrCP_p59v/ | E=2.0
+2025-08-25 10:18:53,482 - INFO - Collected: @#Fall | https://www.instagram.com/sherrihill/p/DLgghbiOh5g/ | E=0.0
+2025-08-25 10:19:13,576 - INFO - Collected: @#Fall | https://www.instagram.com/sherrihill/reel/DLihU-KJzf7/ | E=11.0
+2025-08-25 10:19:39,058 - INFO - Collected: @#Spring | https://www.instagram.com/sherrihill/p/DKkeLQNJqhJ/ | E=1.0
+2025-08-25 10:19:53,799 - INFO - Collected: @peaches_boutique | https://www.instagram.com/sherrihill/p/DNMAi8Qp0ad/ | E=1.0
+2025-08-25 10:20:20,770 - INFO - Collected: @#Spring | https://www.instagram.com/sherrihill/p/DI-AfZvJcid/ | E=112.0
+2025-08-25 10:20:43,630 - INFO - Collected: @#Fall | https://www.instagram.com/sherrihill/p/DLdt7M7pRoA/ | E=1.0
+2025-08-25 10:21:01,751 - INFO - Collected: @#Spring | https://www.instagram.com/sherrihill/p/DKP4RoxJ3vp/ | E=0.0
+2025-08-25 10:21:21,336 - INFO - Collected: @terrycostaprom | https://www.instagram.com/sherrihill/p/DM0EkC1O6Eq/ | E=1.0
+2025-08-25 10:21:39,388 - INFO - Collected: @#spring | https://www.instagram.com/sherrihill/reel/DJpRVDhpmhq/ | E=2.0
+2025-08-25 10:21:40,440 - INFO - Opening source: https://www.instagram.com/sherrihill/tagged/
+2025-08-25 10:22:27,195 - INFO - Collected: @rubiaazeredo | https://www.instagram.com/rubiaazeredo/p/DNstW79YpuV/ | E=2.0
+2025-08-25 10:22:41,683 - INFO - Collected: @gracie_k17 | https://www.instagram.com/gracie_k17/p/DNvbdHt2is8/ | E=1.0
+2025-08-25 10:22:56,321 - INFO - Collected: @themissvictorycoed | https://www.instagram.com/themissvictorycoed/p/DNuZO-M2vXV/ | E=0.0
+2025-08-25 10:23:10,494 - INFO - Collected: @alltheragestores | https://www.instagram.com/alltheragestores/reel/DNtRsYPUobX/ | E=102.0
+2025-08-25 10:23:26,851 - INFO - Collected: @glitzandglamour_prom | https://www.instagram.com/glitzandglamour_prom/reel/DNvxlkcWFeM/ | E=32.0
+2025-08-25 10:23:41,096 - INFO - Collected: @enspire_couture | https://www.instagram.com/enspire_couture/p/DNvY1u0Whg5/ | E=34.0
+2025-08-25 10:23:58,034 - INFO - Collected: @addi.rays | https://www.instagram.com/addi.rays/p/DNwDNuZWpG8/ | E=1.0
+2025-08-25 10:24:20,460 - INFO - Collected: @mayleeb.photo | https://www.instagram.com/mayleeb.photo/p/DNv4-8mQvCb/ | E=1.0
+2025-08-25 10:24:35,996 - INFO - Collected: @carsynhughes | https://www.instagram.com/carsynhughes/p/DNuJNE2XPt3/ | E=1.0
+2025-08-25 10:24:53,755 - INFO - Collected: @blacktiewhitesatin | https://www.instagram.com/blacktiewhitesatin/reel/DNwWxPCwte1/ | E=6.0
+2025-08-25 10:25:05,390 - INFO - Collected: @dresshow | https://www.instagram.com/dresshow/p/DNvHqZz2uzz/ | E=4.0
+2025-08-25 10:25:22,580 - INFO - Collected: @miabellaprom | https://www.instagram.com/miabellaprom/reel/DNtORuV4uSE/ | E=0.0
+2025-08-25 10:25:39,623 - INFO - Collected: @andrea.ber3 | https://www.instagram.com/andrea.ber3/p/DNwsOsTXLmj/ | E=1.0
+2025-08-25 10:25:54,024 - INFO - Collected: @ofseventycouture | https://www.instagram.com/ofseventycouture/p/DNwpxcOYqnJ/ | E=1.0
+2025-08-25 10:26:06,772 - INFO - Collected: @faulkenberyslouisiana | https://www.instagram.com/faulkenberyslouisiana/reel/DNvgv0jwDcU/ | E=12.0
+2025-08-25 10:26:20,700 - INFO - Collected: @alwaysforevergirl | https://www.instagram.com/alwaysforevergirl/p/DNwPB7f3H0G/ | E=35.0
+2025-08-25 10:26:37,818 - INFO - Collected: @muzziesprom | https://www.instagram.com/muzziesprom/reel/DNtHRVhWI1U/ | E=98.0
+2025-08-25 10:27:01,465 - INFO - Collected: @runwayfashionsboutique | https://www.instagram.com/runwayfashionsboutique/p/DNtpFyiZKMo/ | E=1.0
+2025-08-25 10:27:20,764 - INFO - Collected: @addi.rays | https://www.instagram.com/addi.rays/p/DNt2qRX0jrf/ | E=1.0
+2025-08-25 10:27:39,700 - INFO - Collected: @_addiebrown13 | https://www.instagram.com/_addiebrown13/p/DNvyaEp4lNr/ | E=176.0
+2025-08-25 10:27:49,340 - ERROR - Error on https://www.instagram.com/missprissgowns/p/DNspY5DXIJo/: Message: WebDriver session does not exist, or is not active; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+RemoteError@chrome://remote/content/shared/RemoteError.sys.mjs:8:8
+WebDriverError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:199:5
+InvalidSessionIDError@chrome://remote/content/shared/webdriver/Errors.sys.mjs:469:5
+assert.that/<@chrome://remote/content/shared/webdriver/Assert.sys.mjs:581:13
+assert.session@chrome://remote/content/shared/webdriver/Assert.sys.mjs:38:4
+despatch@chrome://remote/content/marionette/server.sys.mjs:315:19
+execute@chrome://remote/content/marionette/server.sys.mjs:289:16
+onPacket/<@chrome://remote/content/marionette/server.sys.mjs:262:20
+onPacket@chrome://remote/content/marionette/server.sys.mjs:263:9
+_onJSONObjectReady/<@chrome://remote/content/marionette/transport.sys.mjs:494:20
+
+2025-08-25 10:27:49,348 - WARNING - Skipping broken/private: https://www.instagram.com/lifeisanaffair/p/DNtBrA5XgnB/
+2025-08-25 10:27:49,382 - WARNING - Skipping broken/private: https://www.instagram.com/aryani_odie/p/DNuGP2n3BNE/
+2025-08-25 10:27:49,386 - WARNING - Skipping broken/private: https://www.instagram.com/countrybrideprom/p/DNuAswIWJFH/
+2025-08-25 10:27:49,389 - WARNING - Skipping broken/private: https://www.instagram.com/girligirl_boutique/p/DNtzChI5JeV/
+2025-08-25 10:27:49,392 - WARNING - Skipping broken/private: https://www.instagram.com/official.raylynnkubik/p/DNvvbdx3PUI/
+2025-08-25 10:27:49,395 - WARNING - Skipping broken/private: https://www.instagram.com/ariana_bella16/p/DNvXpCg3EWC/
+2025-08-25 10:27:49,399 - WARNING - Skipping broken/private: https://www.instagram.com/mariamontgomery/reel/DNs_Px94p0_/
+2025-08-25 10:27:49,403 - WARNING - Skipping broken/private: https://www.instagram.com/miss_knoxvilleiristeen/reel/DNv8JLNXtiJ/
+2025-08-25 10:27:49,408 - WARNING - Skipping broken/private: https://www.instagram.com/ggformals/p/DNswaGJ2k8A/
+2025-08-25 10:27:49,412 - WARNING - Skipping broken/private: https://www.instagram.com/afinermomentspokane/p/DNvgY3O4jnR/
+2025-08-25 10:27:49,417 - WARNING - Skipping broken/private: https://www.instagram.com/ofseventycouture/p/DNwND2gZJUw/
+2025-08-25 10:27:49,422 - WARNING - Skipping broken/private: https://www.instagram.com/jimballdesigns/p/DNsqZqxXE6I/
+2025-08-25 10:27:49,426 - WARNING - Skipping broken/private: https://www.instagram.com/queenschoice/p/DNs2foxWsv9/
+2025-08-25 10:27:49,430 - WARNING - Skipping broken/private: https://www.instagram.com/missneusa/p/DNtErjW3NaZ/
+2025-08-25 10:27:49,434 - WARNING - Skipping broken/private: https://www.instagram.com/girligirl_boutique/reel/DNwFh-kZP0n/
+2025-08-25 10:27:49,438 - WARNING - Skipping broken/private: https://www.instagram.com/officialshelbykayratliff/reel/DNtpoNywpT8/
+2025-08-25 10:27:49,442 - WARNING - Skipping broken/private: https://www.instagram.com/lexsofcarytown/reel/DNtGuYY3H16/
+2025-08-25 10:27:49,446 - WARNING - Skipping broken/private: https://www.instagram.com/viperapparelprom/p/DNvdAGJXMXy/
+2025-08-25 10:27:49,449 - WARNING - Skipping broken/private: https://www.instagram.com/glitzandglamour_prom/reel/DNsvBFr3BUP/
+2025-08-25 10:27:49,453 - WARNING - Skipping broken/private: https://www.instagram.com/gkcoutureprom/reel/DNs5_U3YhXv/
+2025-08-25 10:27:49,457 - WARNING - Skipping broken/private: https://www.instagram.com/jpittard_15/p/DNt9Hp92BKK/
+2025-08-25 10:27:49,461 - WARNING - Skipping broken/private: https://www.instagram.com/nataliem_studio/p/DNt2mrDXCY-/
+2025-08-25 10:27:49,465 - WARNING - Skipping broken/private: https://www.instagram.com/purecoutureprom/reel/DNvKRw24g0U/
+2025-08-25 10:27:49,468 - WARNING - Skipping broken/private: https://www.instagram.com/glory_prom_/p/DNuVAf0WFZ2/
+2025-08-25 10:27:49,471 - WARNING - Skipping broken/private: https://www.instagram.com/missohioforamericastrong/reel/DNs7Pn_YuE1/
+2025-08-25 10:27:49,475 - WARNING - Skipping broken/private: https://www.instagram.com/dressingdreams/reel/DNsws-sXJID/
+2025-08-25 10:27:49,479 - WARNING - Skipping broken/private: https://www.instagram.com/allynrose/reel/DNwELOZ2lae/
+2025-08-25 10:27:49,482 - WARNING - Skipping broken/private: https://www.instagram.com/missgwinnettcountyga/p/DNwJlsHXsCV/
+2025-08-25 10:27:49,486 - WARNING - Skipping broken/private: https://www.instagram.com/gta_east_cricket_club/p/DNwxLNGXApT/
+2025-08-25 10:27:49,489 - WARNING - Skipping broken/private: https://www.instagram.com/nicoleowens_/p/DNwVPtEYkoh/
+2025-08-25 10:27:49,493 - WARNING - Skipping broken/private: https://www.instagram.com/faulkenberyslouisiana/reel/DNtS2TCUoD0/
+2025-08-25 10:27:49,496 - WARNING - Skipping broken/private: https://www.instagram.com/dressingdreams/reel/DNvolHrXI3q/
+2025-08-25 10:27:49,499 - WARNING - Skipping broken/private: https://www.instagram.com/ofseventycouture/p/DNwphZ94qo1/
+2025-08-25 10:27:49,503 - WARNING - Skipping broken/private: https://www.instagram.com/makenciecline/p/DNwjAo-WHIf/
+2025-08-25 10:27:49,506 - WARNING - Skipping broken/private: https://www.instagram.com/elegantevenings/reel/DNvYBEtWuqo/
+2025-08-25 10:27:49,509 - WARNING - Skipping broken/private: https://www.instagram.com/adilynnsformals/reel/DNwWNVou5i9/
+2025-08-25 10:27:49,511 - WARNING - Skipping broken/private: https://www.instagram.com/peaches_boutique/p/DNvfSja4jjV/
+2025-08-25 10:27:49,513 - WARNING - Skipping broken/private: https://www.instagram.com/shopfoxylady/p/DNvaL_-vGG2/
+2025-08-25 10:27:49,515 - WARNING - Skipping broken/private: https://www.instagram.com/missamerica.mo/p/DNtK8uR4roL/
+2025-08-25 10:27:49,517 - WARNING - Skipping broken/private: https://www.instagram.com/kelseyautry/p/DNuGLg42rFS/
+2025-08-25 10:27:49,518 - WARNING - Skipping broken/private: https://www.instagram.com/ofseventycouture/p/DNwakyywvyK/
+2025-08-25 10:27:49,522 - WARNING - Skipping broken/private: https://www.instagram.com/peaches_boutique/reel/DNsswmjR-xX/
+2025-08-25 10:27:49,524 - WARNING - Skipping broken/private: https://www.instagram.com/thelaurennorris/reel/DNvkgTzQH_i/
+2025-08-25 10:27:49,527 - WARNING - Skipping broken/private: https://www.instagram.com/maddison_faulkner_/p/DNvnm-RYpCh/
+2025-08-25 10:27:49,529 - WARNING - Skipping broken/private: https://www.instagram.com/everythingbutthegroom/reel/DNwSYHA5G9R/
+2025-08-25 10:27:49,532 - WARNING - Skipping broken/private: https://www.instagram.com/missmsvol/p/DNvmJqS3Jlw/
+2025-08-25 10:27:49,534 - WARNING - Skipping broken/private: https://www.instagram.com/miss.kayleeklesko/p/DNuOsF02hkC/
+2025-08-25 10:27:49,536 - WARNING - Skipping broken/private: https://www.instagram.com/missgraciemcgee/p/DNtyKt-QuCk/
+2025-08-25 10:27:49,539 - WARNING - Skipping broken/private: https://www.instagram.com/misstnvol/p/DNwhsUhWJjv/
+2025-08-25 10:27:49,543 - WARNING - Skipping broken/private: https://www.instagram.com/ofseventycouture/reel/DNwmowN4qIK/
+2025-08-25 10:27:49,546 - WARNING - Skipping broken/private: https://www.instagram.com/peaches_boutique/reel/DNuhiPZ4oK3/
+2025-08-25 10:27:49,549 - WARNING - Skipping broken/private: https://www.instagram.com/copperpennyoflondon/p/DNt30AzUoj5/
+2025-08-25 10:27:49,552 - WARNING - Skipping broken/private: https://www.instagram.com/missmdteenusa/p/DNuVMiF2o6w/
+2025-08-25 10:27:49,555 - WARNING - Skipping broken/private: https://www.instagram.com/lifeisanaffair/p/DNigsAnI-Qy/
+2025-08-25 10:27:49,557 - WARNING - Skipping broken/private: https://www.instagram.com/girligirl_boutique/reel/DNvbBxFWm9T/
+2025-08-25 10:27:49,560 - WARNING - Skipping broken/private: https://www.instagram.com/girligirl_boutique/reel/DNs4EPd2mWg/
+2025-08-25 10:27:49,562 - WARNING - Skipping broken/private: https://www.instagram.com/viperapparelprom/p/DNtSe7T3PT9/
+2025-08-25 10:27:49,564 - WARNING - Skipping broken/private: https://www.instagram.com/faulkenberys_tennessee/reel/DNwSJTz3NIr/
+2025-08-25 10:27:49,566 - WARNING - Skipping broken/private: https://www.instagram.com/chlorobbins/p/DNwX41_wCK9/
+2025-08-25 10:27:49,568 - WARNING - Skipping broken/private: https://www.instagram.com/_carolinegibson_/p/DNwE51u0j-T/
+2025-08-25 10:27:49,570 - WARNING - Skipping broken/private: https://www.instagram.com/m2prom/p/DNtcNWpUsrF/
+2025-08-25 10:27:49,573 - WARNING - Skipping broken/private: https://www.instagram.com/peaches_boutique/p/DNtPCKJR1L0/
+2025-08-25 10:27:49,575 - WARNING - Skipping broken/private: https://www.instagram.com/roslyn_ibotha/p/DNuybaKYt2P/
+2025-08-25 10:27:49,579 - WARNING - Skipping broken/private: https://www.instagram.com/missnorthwestga/p/DNwtJKdXO8q/
+2025-08-25 10:27:49,581 - WARNING - Skipping broken/private: https://www.instagram.com/shopfaulkenberys/reel/DNuEnRC2kxj/
+2025-08-25 10:27:49,583 - WARNING - Skipping broken/private: https://www.instagram.com/bellaboutiqueknoxville/p/DNwWHXgWqrX/
+2025-08-25 10:27:49,586 - WARNING - Skipping broken/private: https://www.instagram.com/missmdteenusa/p/DNuXH3b2t8j/
+2025-08-25 10:27:49,590 - WARNING - Skipping broken/private: https://www.instagram.com/miss_m.i.a._/p/DNuKfuVQFLj/
+2025-08-25 10:27:49,593 - WARNING - Skipping broken/private: https://www.instagram.com/queenschoice/p/DNvqmjJwHM3/
+2025-08-25 10:27:49,596 - WARNING - Skipping broken/private: https://www.instagram.com/thecastlepromandbridal/reel/DNwO5aWZK_u/
+2025-08-25 10:27:49,600 - WARNING - Skipping broken/private: https://www.instagram.com/missamericasteenky/p/DNvyyByWmLF/
+2025-08-25 10:27:49,603 - WARNING - Skipping broken/private: https://www.instagram.com/blacktiewhitesatin/reel/DNvseMD3IrD/
+2025-08-25 10:27:49,606 - WARNING - Skipping broken/private: https://www.instagram.com/middletonselegantlyelevated/reel/DNvosxuWiBQ/
+2025-08-25 10:27:49,608 - WARNING - Skipping broken/private: https://www.instagram.com/shopfoxylady/p/DNrIl0hPHej/
+2025-08-25 10:27:49,610 - WARNING - Skipping broken/private: https://www.instagram.com/am.peffer/p/DNvZtuZwGEC/
+2025-08-25 10:27:49,612 - WARNING - Skipping broken/private: https://www.instagram.com/southernposhcoutureformal/p/DNvklSO3NB5/
+2025-08-25 10:27:49,614 - WARNING - Skipping broken/private: https://www.instagram.com/missamericasteentx/p/DNt51LsYpox/
+2025-08-25 10:27:49,616 - WARNING - Skipping broken/private: https://www.instagram.com/lifeisanaffair/reel/DNvxQFj3Cdy/
+2025-08-25 10:27:49,617 - WARNING - Skipping broken/private: https://www.instagram.com/afinermomentspokane/reel/DNtNnx_Qlnb/
